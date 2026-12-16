@@ -135,7 +135,7 @@ Aviso no topo do formulário: *"Não informe dados dos seus clientes. Seus dados
 - [ ] Cadastrar o Nível 2 na Kiwify como produto separado (R$ 67)
 - [x] Forma de liberação gratuita definida: aluno adicionado manualmente na área de membros (confirmado na central de ajuda da Kiwify)
 - [ ] Criar o formulário: abrir script.google.com, colar `criar-formulario-desafio.gs`, trocar o link da política e executar `criarFormularioDesafio` (cria formulário, planilha de respostas e a aba "Situação" automática, e mostra os links)
-- [ ] Fazer um check-in de teste com o seu e-mail e ver a aba "Situação" aparecer
+- [ ] Executar `testarDesafio` no script.google.com: confere as regras com dados simulados e envia um check-in de teste real (depois, apagar a linha de teste e executar `atualizarSituacao`)
 - [ ] Atualizar a política de privacidade (Google Forms)
 - [ ] Colocar o link do formulário e da planilha no e-mail de entrega da Kiwify e no ebook
 - [ ] Testar o fluxo inteiro com uma compra de teste

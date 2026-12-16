@@ -8,6 +8,9 @@
  * 3. Troque o LINK_PRIVACIDADE abaixo pelo endereço da sua política de privacidade.
  * 4. Selecione a função criarFormularioDesafio e clique em "Executar". Autorize o acesso quando o Google pedir.
  * 5. Os links aparecem no "Registro de execução". Mande aos compradores só o link do formulário.
+ * 6. Para testar, selecione a função testarDesafio e clique em "Executar". Ela confere as regras com
+ *    dados simulados, envia um check-in de teste no formulário e mostra o resultado no registro.
+ *    Depois, apague a linha de teste na planilha de respostas e execute atualizarSituacao.
  *
  * Depois disso, a aba "Situação" da planilha se atualiza a cada resposta. Quem aparecer como
  * "CONCLUIU" deve ser conferido na Kiwify (compra feita há até 60 dias e sem reembolso) e
@@ -135,7 +138,7 @@ function criarFormularioDesafio() {
 
   const planilha = SpreadsheetApp.create('Desafio 30 Dias: respostas');
   form.setDestination(FormApp.DestinationType.SPREADSHEET, planilha.getId());
-  PropertiesService.getScriptProperties().setProperty('PLANILHA_ID', planilha.getId());
+  PropertiesService.getScriptProperties().setProperties({ PLANILHA_ID: planilha.getId(), FORM_ID: form.getId() });
   ScriptApp.newTrigger('atualizarSituacao').forSpreadsheet(planilha).onFormSubmit().create();
 
   Logger.log('Formulário (envie este link aos compradores): ' + form.getPublishedUrl());
@@ -143,12 +146,10 @@ function criarFormularioDesafio() {
   Logger.log('Planilha de respostas: ' + planilha.getUrl());
 }
 
-/** Lê as respostas e monta a aba "Situação". Roda sozinha a cada resposta; também pode ser executada à mão. */
-function atualizarSituacao() {
-  const ss = SpreadsheetApp.openById(PropertiesService.getScriptProperties().getProperty('PLANILHA_ID'));
-  const respostas = ss.getSheets().find(s => s.getFormUrl());
-  const dados = respostas.getDataRange().getValues();
-  const cab = dados.shift();
+/** Regras do desafio aplicadas às respostas. Recebe as linhas da planilha (com o cabeçalho) e devolve a tabela da aba "Situação". */
+function calcularSituacao(linhas) {
+  const dados = linhas.slice(1);
+  const cab = linhas[0];
   const col = t => cab.findIndex(h => String(h).indexOf(t) === 0);
   const cEmail = col('E-mail usado na compra');
   const cQual = col('Qual check-in');
@@ -157,7 +158,7 @@ function atualizarSituacao() {
   dados.forEach(l => {
     const email = String(l[cEmail]).trim().toLowerCase();
     const n = Number(l[cQual]);
-    if (!email || !n) return;
+    if (!email || !(n >= 1 && n <= 4)) return;
     // Conta as tarefas comparando com a lista (algumas tarefas têm vírgula, então não dá para separar por vírgula).
     const marcadas = String(l[col('Check-in ' + n + ': tarefas')] || '');
     const tarefas = CHECKINS[n - 1].tarefas.filter(t => marcadas.indexOf(t) !== -1).length;
@@ -179,10 +180,75 @@ function atualizarSituacao() {
     const situacao = aceitos.length === 4 ? 'CONCLUIU' : 'Em andamento (' + aceitos.length + ' de 4)';
     saida.push([email].concat(datas, [situacao, aceitos.length === 4 ? 'Compra há até 60 dias e sem reembolso?' : '']));
   });
+  return saida;
+}
 
+/** Lê as respostas e monta a aba "Situação". Roda sozinha a cada resposta; também pode ser executada à mão. */
+function atualizarSituacao() {
+  const ss = SpreadsheetApp.openById(PropertiesService.getScriptProperties().getProperty('PLANILHA_ID'));
+  const respostas = ss.getSheets().find(s => s.getFormUrl());
+  const saida = calcularSituacao(respostas.getDataRange().getValues());
   const aba = ss.getSheetByName('Situação') || ss.insertSheet('Situação');
   aba.clear();
   aba.getRange(1, 1, saida.length, saida[0].length).setValues(saida);
   aba.getRange(1, 1, 1, saida[0].length).setFontWeight('bold');
   aba.setFrozenRows(1);
+  return saida;
+}
+
+/**
+ * Teste completo, para rodar depois de criarFormularioDesafio:
+ * 1) confere as regras com 3 participantes simulados (nada é gravado);
+ * 2) envia um check-in 1 de teste de verdade no formulário e confere se ele aparece na aba "Situação".
+ */
+function testarDesafio() {
+  // Parte 1: regras com dados simulados
+  const cab = ['Carimbo de data/hora', 'E-mail usado na compra', 'Qual check-in você está enviando?'];
+  CHECKINS.forEach((c, i) => cab.push('Check-in ' + (i + 1) + ': tarefas que você fez', 'Check-in ' + (i + 1) + ': ' + c.prova, 'Check-in ' + (i + 1) + ': números do painel (opcional)'));
+  const linha = (data, email, n, qtd, comProva) => {
+    const l = cab.map(() => '');
+    l[0] = new Date(data + 'T10:00:00-03:00'); l[1] = email; l[2] = n;
+    l[cab.indexOf('Check-in ' + n + ': tarefas que você fez')] = CHECKINS[n - 1].tarefas.slice(0, qtd).join(', ');
+    l[cab.indexOf('Check-in ' + n + ': ' + CHECKINS[n - 1].prova)] = comProva ? 'texto de exemplo' : '';
+    return l;
+  };
+  const simulado = [cab,
+    // Ana: segue as regras → CONCLUIU
+    linha('2027-01-05', 'ana@exemplo.com', 1, 7, true), linha('2027-01-12', 'ana@exemplo.com', 2, 6, true),
+    linha('2027-01-19', 'ana@exemplo.com', 3, 5, true), linha('2027-01-27', 'ana@exemplo.com', 4, 9, true),
+    // Bia: manda tudo em 2 dias → só o check-in 1 vale
+    linha('2027-01-05', 'bia@exemplo.com', 1, 7, true), linha('2027-01-05', 'bia@exemplo.com', 2, 7, true),
+    linha('2027-01-06', 'bia@exemplo.com', 3, 7, true), linha('2027-01-06', 'bia@exemplo.com', 4, 9, true),
+    // Caio: 1º envio com 4 tarefas e 2º sem a aplicação não valem; os reenvios valem → 2 de 4
+    linha('2027-01-05', 'caio@exemplo.com', 1, 4, true), linha('2027-01-06', 'caio@exemplo.com', 1, 5, true),
+    linha('2027-01-13', 'caio@exemplo.com', 2, 7, false), linha('2027-01-14', 'caio@exemplo.com', 2, 7, true)];
+  const esperado = { 'ana@exemplo.com': 'CONCLUIU', 'bia@exemplo.com': 'Em andamento (1 de 4)', 'caio@exemplo.com': 'Em andamento (2 de 4)' };
+  let ok = true;
+  calcularSituacao(simulado).slice(1).forEach(l => {
+    const passou = l[5] === esperado[l[0]];
+    ok = ok && passou;
+    Logger.log((passou ? 'OK    ' : 'FALHOU') + ' ' + l[0] + ': ' + l[5] + ' (esperado: ' + esperado[l[0]] + ')');
+  });
+  Logger.log(ok ? 'Parte 1: regras OK.' : 'Parte 1: alguma regra falhou. Me mande este registro.');
+
+  // Parte 2: um check-in de verdade pelo formulário
+  const form = FormApp.openById(PropertiesService.getScriptProperties().getProperty('FORM_ID'));
+  const itens = form.getItems();
+  const item = t => itens.find(i => i.getTitle().indexOf(t) === 0);
+  const emailTeste = 'teste-desafio@exemplo.com';
+  form.createResponse()
+    .withItemResponse(item('E-mail usado na compra').asTextItem().createResponse(emailTeste))
+    .withItemResponse(item('Qual check-in').asMultipleChoiceItem().createResponse('1'))
+    .withItemResponse(item('Check-in 1: tarefas').asCheckboxItem().createResponse(CHECKINS[0].tarefas.slice(0, 5)))
+    .withItemResponse(item('Check-in 1: ' + CHECKINS[0].prova.slice(0, 20)).asParagraphTextItem().createResponse('Resposta de teste'))
+    .submit();
+  Utilities.sleep(8000); // tempo para a resposta chegar à planilha
+  SpreadsheetApp.flush();
+  const linhaTeste = atualizarSituacao().find(l => l[0] === emailTeste);
+  if (linhaTeste && linhaTeste[5] === 'Em andamento (1 de 4)') {
+    Logger.log('Parte 2: OK. O check-in de teste chegou à planilha e apareceu na aba "Situação" como "Em andamento (1 de 4)".');
+    Logger.log('Agora apague a linha de ' + emailTeste + ' na aba de respostas e execute atualizarSituacao.');
+  } else {
+    Logger.log('Parte 2: o check-in de teste ainda não apareceu. Espere 1 minuto e execute atualizarSituacao; se continuar sem aparecer, me mande este registro.');
+  }
 }
