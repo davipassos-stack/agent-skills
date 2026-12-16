@@ -53,7 +53,7 @@ Taxa usada: **8,99% + R$ 2,49 por venda**, valor citado por fontes de terceiros.
 - [ ] Cadastrar como order bump no checkout. **Se não ficar pronto até D-8, lançar sem order bump** e adicionar na semana 3. Não anunciar nada que ainda não existe.
 
 ### Desafio 30 Dias (fidelização)
-- [ ] **Produzir o Nível 2 antes de D0.** Ele é o prêmio do desafio e já aparece no ebook e na página. Se não ficar pronto, tirar o desafio do ebook e da página até ficar (detalhes em `fidelizacao/desafio-30-dias.md`).
+- [x] **Produzir o Nível 2 antes de D0** (feito em 16/12/2026; falta o teste dos prompts no ChatGPT e no Gemini). Ele é o prêmio do desafio e já aparece no ebook e na página. Se não ficar pronto, tirar o desafio do ebook e da página até ficar (detalhes em `fidelizacao/desafio-30-dias.md`).
 - [ ] Criar o formulário do desafio no Google Forms e colocar os links do formulário e da planilha no e-mail de entrega da Kiwify.
 - [ ] Gerar o PDF com o link: `LINK_DESAFIO="https://..." node build/build.mjs`.
 

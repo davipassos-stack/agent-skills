@@ -21,7 +21,7 @@ O ebook ensina o método. O Nível 2 entrega **ferramentas prontas e específica
 | 1. Seu assistente de negócio | Passo a passo para salvar a ficha do negócio e instruções permanentes nas ferramentas que permitem (recursos de projetos, instruções personalizadas ou assistentes personalizados, conforme o que estiver disponível no plano gratuito na data), e um modelo de instruções pronto |
 | 2. Automações sem programar | Google Forms + Planilhas para pedidos, agendamentos e pesquisa de satisfação; respostas rápidas e etiquetas do WhatsApp Business organizadas como funil |
 | 3. Decisões com os seus dados | Como exportar vendas da maquininha ou do sistema, limpar com IA (sem dados pessoais) e analisar: curva ABC, dia e horário de pico, sazonalidade, previsão de produção |
-| 4. Playbooks por segmento | Alimentação, beleza e estética, serviços automotivos e técnicos, varejo: para cada um, 20 prompts específicos, calendário de 12 meses com datas e ações, e os 3 testes que mais costumam valer a pena (marcados como hipóteses a testar) |
+| 4. Playbooks por segmento | Alimentação, beleza e estética, serviços automotivos e técnicos, varejo: para cada um, 12 prompts específicos, calendário de 12 meses com datas e ações, e os 3 testes que mais costumam valer a pena (marcados como hipóteses a testar) |
 | 5. 50 prompts avançados | Análise de dados, negociação, precificação dinâmica, recuperação de clientes, treinamento de equipe |
 | 6. Plano de 90 dias | Continuação do Desafio: um teste a cada duas semanas, com o painel ampliado para 8 números |
 

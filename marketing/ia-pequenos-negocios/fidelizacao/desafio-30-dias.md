@@ -114,7 +114,7 @@ Aviso no topo do formulário: *"Não informe dados dos seus clientes. Seus dados
 
 ## Checklist de implantação
 
-- [ ] Produzir o Nível 2 (spec em `produto/ia-pequenos-negocios/nivel-2/spec.md`)
+- [x] Produzir o Nível 2 (`produto/ia-pequenos-negocios/nivel-2/dist/`)
 - [ ] Cadastrar o Nível 2 na Kiwify como produto separado (R$ 67)
 - [ ] Confirmar a forma de liberação gratuita (acesso manual ou cupom de 100%)
 - [ ] Criar o formulário no Google Forms com as perguntas acima
