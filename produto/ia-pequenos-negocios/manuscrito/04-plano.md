@@ -66,3 +66,19 @@ Aja como um consultor de pequenos negócios focado em resultados. Abaixo está o
 :::
 
 Depois disso, o ciclo se repete: um teste por vez, painel toda semana, decisão a cada duas semanas. É esse hábito, mais do que qualquer ferramenta, que melhora o resultado com o tempo.
+
+## Desafio 30 Dias: conclua o plano e ganhe o Nível 2
+
+Quem comprou este livro pode participar do **Desafio 30 Dias**. Siga este plano, envie um registro rápido por semana e, ao concluir, ganhe acesso gratuito ao **Nível 2**: uma extensão com planilhas prontas, playbooks por segmento, automações sem programar e um plano de 90 dias. Fora do desafio, o Nível 2 é vendido à parte.
+
+::: {.box .tip}
+**Regras do desafio**
+
+1. Baixe a planilha do desafio e envie os 5 registros (semana 0 e semanas 1 a 4) pelo formulário, em até **60 dias** depois da compra.
+2. O prêmio depende de **aplicar o método e medir**, não de os números terem melhorado.
+3. Os números do seu negócio são opcionais: você pode enviar só a variação em porcentagem. Nunca envie dados dos seus clientes.
+4. Concluiu? O Nível 2 é liberado em até 5 dias úteis no e-mail usado na compra.
+5. Não há sorteio: todos que cumprirem as regras recebem o prêmio. Quem pedir reembolso do livro sai do desafio.
+
+Planilha e formulário do desafio: LINK_DESAFIO_PLACEHOLDER
+:::

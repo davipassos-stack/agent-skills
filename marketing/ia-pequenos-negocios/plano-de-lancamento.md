@@ -36,7 +36,7 @@ Taxa usada: **8,99% + R$ 2,49 por venda**, valor citado por fontes de terceiros.
 
 ### Na Kiwify
 - [ ] Criar a conta e confirmar no site oficial: taxas, prazos de saque, cupons, order bump, pixel e regras de afiliados.
-- [ ] Cadastrar o produto: PDF de 61 páginas, capa (`pagina-de-vendas/assets/capa.png`), descrições (`descricao-kiwify.md`), R$ 37, garantia de 7 dias.
+- [ ] Cadastrar o produto: PDF de 62 páginas, capa (`pagina-de-vendas/assets/capa.png`), descrições (`descricao-kiwify.md`), R$ 37, garantia de 7 dias.
 - [ ] Criar o **cupom de lançamento** que leva o preço para R$ 27, válido de D0 a D+6. Se a Kiwify não tiver cupom, criar uma oferta com esse preço e desativá-la em D+7.
 - [ ] Configurar o e-mail de entrega e o e-mail de suporte.
 - [ ] **Fazer uma compra de teste** com seu próprio cartão ou Pix, receber o PDF, pedir o reembolso e confirmar que tudo funciona.
@@ -51,6 +51,11 @@ Taxa usada: **8,99% + R$ 2,49 por venda**, valor citado por fontes de terceiros.
 ### Produto do order bump: "30 dias de posts prontos" (R$ 17)
 - [ ] O `ebook-producer` cria um PDF curto com 30 legendas e ideias de post para 3 segmentos (alimentação, beleza e serviços), usando os prompts do kit.
 - [ ] Cadastrar como order bump no checkout. **Se não ficar pronto até D-8, lançar sem order bump** e adicionar na semana 3. Não anunciar nada que ainda não existe.
+
+### Desafio 30 Dias (fidelização)
+- [ ] **Produzir o Nível 2 antes de D0.** Ele é o prêmio do desafio e já aparece no ebook e na página. Se não ficar pronto, tirar o desafio do ebook e da página até ficar (detalhes em `fidelizacao/desafio-30-dias.md`).
+- [ ] Criar o formulário do desafio no Google Forms e colocar os links do formulário e da planilha no e-mail de entrega da Kiwify.
+- [ ] Gerar o PDF com o link: `LINK_DESAFIO="https://..." node build/build.mjs`.
 
 ### Jurídico (pendências do parecer)
 - [ ] Conversa com contador: vender como pessoa física ou com CNPJ, CNAE e emissão de nota.

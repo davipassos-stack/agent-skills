@@ -10,7 +10,7 @@
 **Página de obrigado / suporte:** e-mail de contato
 
 ## Descrição curta (até ~300 caracteres)
-Guia prático para donos de pequenos negócios usarem IA gratuita no atendimento, no marketing, nas vendas e nas finanças, com um método simples para medir resultados. PDF com 61 páginas, 100 prompts prontos e plano de 30 dias.
+Guia prático para donos de pequenos negócios usarem IA gratuita no atendimento, no marketing, nas vendas e nas finanças, com um método simples para medir resultados. PDF com 62 páginas, 100 prompts prontos e plano de 30 dias.
 
 ## Descrição longa
 Você já testou o ChatGPT, mas não sabe se o seu negócio melhorou? Este ebook ensina um método simples: meça 5 números, aplique a IA em um ponto de cada vez e compare.
