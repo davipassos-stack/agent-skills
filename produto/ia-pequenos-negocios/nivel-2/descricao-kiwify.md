@@ -3,8 +3,10 @@
 **Nome do produto:** IA para Pequenos Negócios: Nível 2
 **Tipo:** Arquivo (ZIP com PDF, 4 planilhas e o modelo de instruções)
 **Arquivo:** `dist/IA-para-Pequenos-Negocios-Nivel-2.zip`
-**Preço:** R$ 67 (hipótese, validar com o CFO) · R$ 47 para compradores do ebook que não concluíram o desafio
-**Gratuito para:** concluintes do Desafio 30 Dias (acesso manual ou cupom de 100%, a confirmar na Kiwify)
+**Preço:** R$ 67 (validado pelo CFO, ver `../financas-precos.md`) · R$ 46,90 para compradores do ebook que não concluíram o desafio
+**Entrega:** área de membros da Kiwify (o ZIP como material do módulo)
+**Gratuito para:** concluintes do Desafio 30 Dias, adicionados manualmente como alunos na área de membros
+**Desconto para compradores do ebook:** desconto automático da Kiwify para quem comprou o ebook (30%: R$ 67 → R$ 46,90)
 **Garantia:** 7 dias
 
 ## Descrição curta

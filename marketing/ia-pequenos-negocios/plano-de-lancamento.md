@@ -17,7 +17,7 @@ A meta é de **validação**, não uma previsão de faturamento: ainda não exis
 
 ## Números por venda (CFO)
 
-Taxa usada: **8,99% + R$ 2,49 por venda**, valor citado por fontes de terceiros. As fontes divergem; **confirmar na página oficial da Kiwify antes do lançamento**. Impostos não estão incluídos (dependem do enquadramento, a definir com contador).
+Taxa usada: **8,99% + R$ 2,49 por venda aprovada**, confirmada na central de ajuda oficial da Kiwify em 16/12/2026 (sem mensalidade e sem taxa em reembolsos ou chargebacks). Impostos não estão incluídos (dependem do enquadramento, a definir com contador).
 
 | Cenário | Preço | Líquido por venda (antes de impostos) |
 |---|---|---|
@@ -29,15 +29,15 @@ Taxa usada: **8,99% + R$ 2,49 por venda**, valor citado por fontes de terceiros.
 
 **Regras de decisão:**
 - **Custo máximo por venda em anúncio (CAC):** R$ 31 empata; **meta de CAC ≤ R$ 15**, para sobrar pelo menos metade da receita.
-- **Recebimento:** Pix em cerca de 2 dias e cartão em cerca de 15 dias, segundo fontes de terceiros. Não gastar em anúncio dinheiro que ainda não caiu.
+- **Recebimento:** Pix e boleto em 2 dias e cartão em 15 dias corridos, segundo a central de ajuda da Kiwify. Não gastar em anúncio dinheiro que ainda não caiu.
 - **Reembolso:** o direito de arrependimento é de 7 dias. Separar mentalmente o dinheiro das vendas da última semana até o prazo passar.
 
 ## Fase 1 · Preparação (D-14 a D-8)
 
 ### Na Kiwify
-- [ ] Criar a conta e confirmar no site oficial: taxas, prazos de saque, cupons, order bump, pixel e regras de afiliados.
+- [ ] Criar a conta. (Já conferido na central de ajuda: taxa 8,99% + R$ 2,49; cupons de 1% a 95% com validade; order bump com comissão de afiliado; inclusão manual de alunos gratuita. Ainda conferir no painel: pixel e regras do marketplace de afiliados.)
 - [ ] Cadastrar o produto: PDF de 62 páginas, capa (`pagina-de-vendas/assets/capa.png`), descrições (`descricao-kiwify.md`), R$ 37, garantia de 7 dias.
-- [ ] Criar o **cupom de lançamento** que leva o preço para R$ 27, válido de D0 a D+6. Se a Kiwify não tiver cupom, criar uma oferta com esse preço e desativá-la em D+7.
+- [ ] Criar o **cupom de lançamento** `LANCAMENTO27` com **27% de desconto** (R$ 37 → R$ 27,01), válido de D0 a D+6, no painel do produto (Configurações → cupons). Na abertura, o botão da página usa o link com o cupom já aplicado: `https://pay.kiwify.com.br/SEU-LINK?coupon=LANCAMENTO27`. Em D+7, voltar o link sem cupom.
 - [ ] Configurar o e-mail de entrega e o e-mail de suporte.
 - [ ] **Fazer uma compra de teste** com seu próprio cartão ou Pix, receber o PDF, pedir o reembolso e confirmar que tudo funciona.
 
@@ -49,8 +49,8 @@ Taxa usada: **8,99% + R$ 2,49 por venda**, valor citado por fontes de terceiros.
 - [ ] Criar links com UTM para cada canal (ex.: `?utm_source=whatsapp`, `?utm_source=instagram`, `?utm_source=parceiro-nome`), para saber de onde veio cada venda.
 
 ### Produto do order bump: "30 dias de posts prontos" (R$ 17)
-- [ ] O `ebook-producer` cria um PDF curto com 30 legendas e ideias de post para 3 segmentos (alimentação, beleza e serviços), usando os prompts do kit.
-- [ ] Cadastrar como order bump no checkout. **Se não ficar pronto até D-8, lançar sem order bump** e adicionar na semana 3. Não anunciar nada que ainda não existe.
+- [x] Produzido: `produto/ia-pequenos-negocios/order-bump/dist/30-Dias-de-Posts-Prontos.pdf` (18 páginas, 90 posts para alimentação, beleza e serviços).
+- [ ] Cadastrar como order bump no checkout do ebook (texto em `produto/ia-pequenos-negocios/order-bump/descricao-kiwify.md`).
 
 ### Desafio 30 Dias (fidelização)
 - [x] **Produzir o Nível 2 antes de D0** (feito em 16/12/2026; falta o teste dos prompts no ChatGPT e no Gemini). Ele é o prêmio do desafio e já aparece no ebook e na página. Se não ficar pronto, tirar o desafio do ebook e da página até ficar (detalhes em `fidelizacao/desafio-30-dias.md`).

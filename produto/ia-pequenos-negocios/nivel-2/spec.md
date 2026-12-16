@@ -3,7 +3,7 @@
 Status: rascunho para aprovação do CEO · 16/12/2026
 
 ## Papel no negócio
-Prêmio do **Desafio 30 Dias** (gratuito para quem conclui) e produto vendido à parte: R$ 67 (hipótese, validar com CFO) e R$ 47 para compradores do ebook que não concluíram o desafio.
+Prêmio do **Desafio 30 Dias** (gratuito para quem conclui) e produto vendido à parte: R$ 67 (validado em `../financas-precos.md`) e R$ 46,90 para compradores do ebook que não concluíram o desafio.
 
 ## Para quem
 Quem já aplicou o básico (painel de 5 números, respostas prontas, calendário de posts) e quer ganhar mais tempo e tomar decisões melhores com os próprios dados.

@@ -259,7 +259,10 @@ Estas são as fichas dos meus 6 ciclos e o painel de 8 números das últimas 12 
 
 # Fontes e créditos {.unnumbered}
 
-- Recursos de personalização das ferramentas de IA (projetos, assistentes e instruções) conforme informações públicas e comparativos de dezembro de 2026; confira a central de ajuda de cada ferramenta, pois esses recursos mudam com frequência.
+- Projetos no Claude (central de ajuda): <https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects>
+- Projetos no ChatGPT (central de ajuda): <https://help.openai.com/en/articles/10169521-projects-in-chatgpt>
+- Gems no Gemini e transição para skills (central de ajuda): <https://support.google.com/gemini/answer/15146780>
+- Esses recursos mudam com frequência: confira a central de ajuda de cada ferramenta.
 - Google Forms e Planilhas Google: <https://support.google.com/docs>
 - WhatsApp Business (recursos do aplicativo): <https://whatsappbusiness.com/pt-br/products/business-app-features/>
 - Lei Geral de Proteção de Dados (Lei 13.709/2018): <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>

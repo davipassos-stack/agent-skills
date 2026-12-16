@@ -52,10 +52,10 @@ Liberação do Nível 2  ──►  convite opcional para depoimento
 | Planilha do desafio | `Planilha-Desafio-30-Dias.xlsx` (nesta pasta) | Abre no Excel e no Planilhas Google; tem o painel com fórmulas e o checklist dos 20 dias úteis |
 | Registros semanais | Google Forms | Um formulário só, com a pergunta "qual semana você está enviando?" |
 | Controle de quem concluiu | Planilha de respostas do Google Forms | Uma coluna de contagem por e-mail mostra quem tem os 5 registros |
-| Entrega do Nível 2 | Kiwify | Opções a confirmar na Kiwify: liberar acesso manual ao produto do Nível 2, ou cupom de 100% de uso único para cada concluinte. Plano B: enviar o arquivo por e-mail |
+| Entrega do Nível 2 | Kiwify (área de membros) | Cadastrar o Nível 2 com entrega pela área de membros e **adicionar cada concluinte manualmente como aluno** (nome e e-mail), o que é gratuito segundo a central de ajuda da Kiwify. Cupom não serve: o máximo é 95% |
 | Mensagens | E-mail da Kiwify e WhatsApp (só para quem aceitou) | Textos abaixo |
 
-**Confirmar na Kiwify antes de lançar:** se dá para liberar acesso manual a um produto e se existem cupons de 100% de uso único.
+**Oferta de R$ 46,90 para quem não concluiu:** usar o recurso de desconto automático da Kiwify para quem já comprou outro produto (o ebook), em vez de um código que pode circular.
 
 ## Formulário de registro semanal
 
@@ -89,8 +89,8 @@ Aviso no topo do formulário: *"Não informe dados dos seus clientes. Seus dados
 
 | Item | Valor | Observação |
 |---|---|---|
-| Preço do Nível 2 fora do desafio | **R$ 67** (hipótese) | Validar com o CFO depois de produzido |
-| Preço para compradores do ebook que não concluíram | R$ 47 | Desconto real, sem prazo falso |
+| Preço do Nível 2 fora do desafio | **R$ 67** | Validado em `produto/ia-pequenos-negocios/financas-precos.md` |
+| Preço para compradores do ebook que não concluíram | R$ 46,90 | Desconto real, sem prazo falso |
 | Custo de liberar para quem concluiu | Próximo de zero | Produto digital; o custo é o tempo de conferir os registros |
 | Benefícios esperados | Menos reembolso, mais depoimentos reais, mais indicação | Medir antes de afirmar |
 
@@ -116,8 +116,8 @@ Aviso no topo do formulário: *"Não informe dados dos seus clientes. Seus dados
 
 - [x] Produzir o Nível 2 (`produto/ia-pequenos-negocios/nivel-2/dist/`)
 - [ ] Cadastrar o Nível 2 na Kiwify como produto separado (R$ 67)
-- [ ] Confirmar a forma de liberação gratuita (acesso manual ou cupom de 100%)
-- [ ] Criar o formulário no Google Forms com as perguntas acima
+- [x] Forma de liberação gratuita definida: aluno adicionado manualmente na área de membros (confirmado na central de ajuda da Kiwify)
+- [ ] Criar o formulário: abrir script.google.com, colar `criar-formulario-desafio.gs`, trocar o link da política e executar `criarFormularioDesafio` (cria formulário + planilha de respostas e mostra os links)
 - [ ] Atualizar a política de privacidade (Google Forms)
 - [ ] Colocar o link do formulário e da planilha no e-mail de entrega da Kiwify e no ebook
 - [ ] Testar o fluxo inteiro com uma compra de teste

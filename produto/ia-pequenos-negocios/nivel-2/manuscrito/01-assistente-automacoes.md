@@ -4,13 +4,13 @@ No primeiro livro você criou a **ficha do negócio** e passou a colá-la no com
 
 ## Onde montar (situação em dezembro de 2026)
 
-As ferramentas mudam rápido os recursos dos planos gratuitos. Pelo que as próprias empresas e os comparativos indicavam em dezembro de 2026:
+As ferramentas mudam rápido os recursos dos planos gratuitos. Pelas centrais de ajuda oficiais, em dezembro de 2026:
 
 | Ferramenta | Recurso | No plano gratuito |
 |---|---|---|
-| **Claude** | Projetos (instruções e arquivos fixos por projeto) | Disponível, com limite de projetos |
-| **ChatGPT** | Projetos (instruções e arquivos por projeto) | Disponível, com limite de arquivos por projeto |
-| **Gemini** | Gems / novos recursos de personalização | Em mudança: confira o que está disponível na sua conta |
+| **Claude** | Projetos (instruções e arquivos fixos por projeto) | Disponível: até 5 projetos na conta gratuita |
+| **ChatGPT** | Projetos (instruções e arquivos por projeto) | Disponível: até 5 arquivos por projeto na conta gratuita |
+| **Gemini** | Gems, que em contas pessoais passaram a "skills" a partir de novembro de 2026 | Em transição: confira na sua conta |
 | **Qualquer uma** | Instruções personalizadas ou memória | Varia por ferramenta e plano |
 
 **Se nenhum recurso estiver disponível na sua conta**, use o **plano B**, que funciona sempre: guarde as instruções do próximo tópico em um bloco de notas e cole no início de cada conversa nova. É menos prático, mas o resultado é o mesmo.

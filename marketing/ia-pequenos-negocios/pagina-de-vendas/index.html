@@ -193,7 +193,10 @@
 <script>
   // Cole aqui o link de checkout do produto na Kiwify (Produtos → seu produto → Links)
   const CHECKOUT_URL = 'https://pay.kiwify.com.br/COLE-SEU-LINK-AQUI';
-  document.querySelectorAll('[data-checkout]').forEach(a => a.href = CHECKOUT_URL);
+  // Semana de lançamento: CUPOM = 'LANCAMENTO27'. A partir de D+7: CUPOM = ''.
+  const CUPOM = '';
+  const link = CUPOM ? CHECKOUT_URL + '?coupon=' + encodeURIComponent(CUPOM) : CHECKOUT_URL;
+  document.querySelectorAll('[data-checkout]').forEach(a => a.href = link);
 </script>
 </body>
 </html>
