@@ -39,13 +39,13 @@ TOC_PLACEHOLDER
 
 # Antes de começar: por que medir é o que separa brincar de IA de ter resultado {.unnumbered}
 
-Se você tem um pequeno negócio no Brasil, a chance de já ter usado inteligência artificial é grande. Uma pesquisa do Sebrae com o Meta Instituto de Pesquisa, feita com 7.182 donos de pequenos negócios entre março e maio de 2026, indicou que 52% tinham usado alguma ferramenta de IA nas duas semanas anteriores à entrevista.
+Se você tem um pequeno negócio no Brasil, a chance de já ter usado inteligência artificial é grande. Uma pesquisa do Sebrae com o Meta Instituto de Pesquisa, feita com 7.182 donos de pequenos negócios entre 24 de março e 8 de maio de 2026, indicou que 52% tinham usado alguma ferramenta de IA nas duas semanas anteriores à entrevista.
 
-Mas usar não é o mesmo que ter resultado. Outra pesquisa, do Sebrae com a FGV IBRE, mostrou que quase todo mundo conhece a IA, mas só uma parcela pequena usa com frequência. E um levantamento do Sebrae no Espírito Santo apontou que a imensa maioria de quem usa fica só no "bate-papo": pergunta uma coisa ou outra, gera um texto de vez em quando, e para por aí.
+Mas usar não é o mesmo que ter resultado. Uma pesquisa do Sebrae no Espírito Santo, também de 2026, mostrou que, entre os pequenos negócios que usam IA, 95,6% recorrem a chats e assistentes virtuais. O próprio Sebrae avalia que o uso ainda está concentrado em aplicações básicas: pergunta uma coisa ou outra, gera um texto de vez em quando, e para por aí.
 
 É aí que está a oportunidade deste livro.
 
-Quando os pequenos empresários são perguntados sobre o maior benefício da IA, a resposta que mais aparece é **economia de tempo** (foi a primeira colocada na pesquisa da FGV com micro e pequenas empresas). Tempo é ótimo. Mas tempo economizado só vira resultado se for usado em algo que traz cliente, venda ou lucro. E só dá para saber se isso aconteceu **medindo**.
+Quando os pequenos empresários são perguntados sobre o maior benefício da IA, a resposta que mais aparece é **economia de tempo**: foi a primeira colocada entre as micro e pequenas empresas (34%) em pesquisa do Sebrae com a FGV IBRE publicada em janeiro de 2026. Tempo é ótimo. Mas tempo economizado só vira resultado se for usado em algo que traz cliente, venda ou lucro. E só dá para saber se isso aconteceu **medindo**.
 
 Por isso este livro tem um jeito próprio de trabalhar:
 
