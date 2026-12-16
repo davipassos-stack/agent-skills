@@ -1,16 +1,27 @@
 ::: {.cover}
-::: {.cover-tag}
-Guia prático · edição 2027
+::: {.cover-top}
+<span>Guia prático</span><span>Edição 2027</span>
 :::
 
-# IA para Pequenos Negócios {.cover-title .unnumbered .unlisted}
+# <span class="cv-ia">IA</span> para Pequenos Negócios {.cover-title .unnumbered .unlisted}
 
 ::: {.cover-sub}
-Para quem ainda não usa inteligência artificial e quer atender melhor, vender mais e saber o que funcionou
+Atenda melhor, venda mais e saiba o que funcionou. Para quem ainda não usa inteligência artificial.
 :::
 
-::: {.cover-author}
-AUTOR_PLACEHOLDER
+```{=html}
+<div class="cover-card">
+  <div class="cc-head"><span>Seu painel de 5 números</span><span>Semana 1</span><span>Semana 4</span></div>
+  <div class="cc-row"><span>Horas em tarefas repetitivas</span><i></i><i></i></div>
+  <div class="cc-row"><span>Contatos novos</span><i></i><i></i></div>
+  <div class="cc-row"><span>Conversão</span><i></i><i></i></div>
+  <div class="cc-row"><span>Ticket médio</span><i></i><i></i></div>
+  <div class="cc-row"><span>Clientes que voltaram</span><i></i><i></i></div>
+</div>
+```
+
+::: {.cover-foot}
+<span class="cv-author">AUTOR_PLACEHOLDER</span><span class="cv-perks">30 prompts · Plano de 30 dias · Ferramentas gratuitas</span>
 :::
 :::
 
