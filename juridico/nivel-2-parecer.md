@@ -17,6 +17,7 @@ Este parecer aponta riscos e não substitui advogado ou contador.
 | Recursos de ferramentas com data | OK | Datado e com plano B |
 | Promessa de resultado | OK | Testes marcados como hipóteses; aviso nos créditos |
 | Prêmio do Desafio 30 Dias | OK | Produto pronto antes da abertura das vendas, como exigido |
+| Regras do desafio, versão 2 (16/12/2026) | OK | Prêmio continua condicionado a participação, não a resultado; sem sorteio; regras visíveis no ebook e na página antes da compra. A "aplicação da semana" pede só conteúdo do próprio participante (texto criado, link público do perfil, combo, decisão), nunca dados de clientes; a política de privacidade foi atualizada com esses campos |
 
 ## Bloqueios
 Nenhum.

@@ -13,7 +13,7 @@ const manus = join(root, 'manuscrito');
 const files = readdirSync(manus).filter(f => f.endsWith('.md')).sort().map(f => join(manus, f));
 const body = execFileSync('pandoc', ['-f', 'markdown+hard_line_breaks', '-t', 'html5', ...files], { encoding: 'utf8' })
   .replaceAll('AUTOR_PLACEHOLDER', autor)
-  .replaceAll('LINK_DESAFIO_PLACEHOLDER', process.env.LINK_DESAFIO || 'enviado no e-mail de compra');
+  .replaceAll('LINK_DESAFIO_PLACEHOLDER', process.env.LINK_DESAFIO || 'na área de membros, junto com este PDF');
 
 const html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>IA para Pequenos Negócios</title>
 <link rel="stylesheet" href="estilo.css"></head><body>${body}

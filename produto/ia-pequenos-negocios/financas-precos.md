@@ -19,7 +19,7 @@ Data: 16/12/2026 · Taxa Kiwify confirmada na central de ajuda oficial: **8,99% 
 - **Teste:** depois de 30 vendas, comparar R$ 67 com R$ 57 em duas semanas cada (um teste por vez, como no livro).
 
 ## Custo do desafio
-Entregar o Nível 2 para quem conclui não tem custo direto: é produto digital, e a inclusão manual de alunos na Kiwify é gratuita. O custo é o tempo de conferir os registros (estimativa: 2 a 3 minutos por concluinte).
+Entregar o Nível 2 para quem conclui não tem custo direto: é produto digital, e a inclusão manual de alunos na Kiwify é gratuita. O custo é o tempo de conferir a compra na Kiwify de quem aparece como CONCLUIU na aba "Situação" e adicionar como aluno (estimativa: 2 minutos por concluinte).
 
 ## Pedido médio esperado (hipóteses a medir)
 Com 20% de aceite do order bump: R$ 31,18 + 0,20 × R$ 12,98 = **R$ 33,78 líquido por pedido** no preço cheio.

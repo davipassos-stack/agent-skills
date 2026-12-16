@@ -33,5 +33,5 @@ As pesquisas acima medem principalmente a percepção dos empresários, não gan
 ::: {.closing}
 **Obrigado pela leitura.**
 
-Agora é com você: escolha a ferramenta, monte o painel e comece pela semana 0.
+Agora é com você: abra o plano do capítulo 9 e comece pelo dia 1.
 :::
