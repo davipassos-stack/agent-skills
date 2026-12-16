@@ -1,6 +1,6 @@
 ::: {.cover}
 ::: {.cover-tag}
-GUIA PRÁTICO · EDIÇÃO 2027
+GUIA PRÁTICO · 1ª EDIÇÃO
 :::
 
 # IA para Pequenos Negócios {.cover-title .unnumbered .unlisted}

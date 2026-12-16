@@ -201,23 +201,36 @@ Substitua o que está entre colchetes. Para melhores resultados, cole sua **fich
 99. Me ajude a definir uma meta realista para o próximo mês com base nestes números: [números].
 100. Aja como um conselheiro crítico: aponte os 3 maiores riscos do meu plano para o próximo trimestre: [plano].
 
-# Fontes e para saber mais {.unnumbered}
+# Fontes e referências {.unnumbered}
 
-Dados citados neste livro (consultados em dezembro de 2026):
+Consultadas em dezembro de 2026. Alguns dados de pesquisa foram obtidos em matérias e resumos que citam o estudo original (indicados como "fonte secundária"); recomendamos consultar o relatório completo de cada instituição.
 
-- **Sebrae e Meta Instituto de Pesquisa — Transformação Digital nos Pequenos Negócios (2026):** 7.182 entrevistados entre março e maio de 2026; 52% usaram IA nas duas semanas anteriores à entrevista. Dados divulgados por veículos de imprensa; consulte o relatório completo no site do Sebrae.
-- **Sebrae e FGV IBRE (2026):** conhecimento amplo da IA entre micro e pequenas empresas, com uso frequente ainda minoritário; "economia de tempo" como principal benefício percebido entre as MPEs. Blog do IBRE: blogdoibre.fgv.br.
-- **Sebrae/ES:** a grande maioria de quem usa IA fica restrita a chats e assistentes virtuais.
-- **Serasa Experian (2026):** pesquisa com 1.565 PMEs; produtividade como principal benefício apontado por 58,7% das que usam ou pretendem usar IA. serasaexperian.com.br.
-- **Cetic.br — TIC Empresas 2025 (divulgada em 2026):** adoção de IA nas empresas brasileiras passou de 13% (2024) para 17% (2025). cetic.br.
+## Pesquisas e dados citados
 
-Ferramentas e recursos gratuitos citados:
+- **Sebrae e Meta Instituto de Pesquisa — Transformação Digital nos Pequenos Negócios (2026).** 7.182 entrevistados entre março e maio de 2026; 52% usaram IA nas duas semanas anteriores à entrevista. Fontes secundárias: <https://fourclass.com.br/blog/ia-nos-pequenos-negocios-pesquisa-sebrae/> e <https://www.tsnlab.com.br/blog/mais-da-metade-dos-pequenos-negocios-do-brasil-ja-usa-ia-para-que>
+- **Sebrae e FGV IBRE — uso de IA nos negócios no Brasil (2026).** Economia de tempo como principal benefício percebido pelas micro e pequenas empresas. <https://blogdoibre.fgv.br/posts/uso-de-ia-nos-negocios-no-brasil-0>
+- **Sebrae/ES — uso restrito a chats e assistentes virtuais.** Fonte secundária: <https://www.hub2grow.com.br/blog/pequenas-empresas-ja-usam-ia>
+- **Sebrae — Pulso dos Pequenos Negócios (13ª edição).** Fonte secundária: <https://www.mixvale.com.br/2026/11/10/80-dos-pequenos-negocios-ja-usam-ou-planejam-usar-ia-aponta-sebrae/>
+- **Serasa Experian (2026).** 1.565 PMEs; produtividade como principal benefício para 58,7% das que usam ou pretendem usar IA. <https://www.serasaexperian.com.br/sala-de-imprensa/pmes/produtividade-e-o-principal-beneficio-da-IA-para-59-por-cento-das-pmes-aponta-pesquisa-da-serasa-experian/>
+- **Cetic.br — TIC Empresas.** Adoção de IA nas empresas brasileiras. <https://cetic.br/pt/pesquisa/empresas/>
 
-- Cursos gratuitos de IA do Sebrae: sebrae.com.br e agenciasebrae.com.br
-- Perfil da Empresa no Google: business.google.com/br/business-profile
-- WhatsApp Business: whatsappbusiness.com/pt-br
-- ChatGPT (chatgpt.com), Gemini (gemini.google.com), Claude (claude.ai), Copilot (copilot.microsoft.com), Meta AI (meta.ai)
-- Lei Geral de Proteção de Dados (Lei 13.709/2018) e orientações da ANPD para agentes de pequeno porte: gov.br/anpd
+## Ferramentas e recursos gratuitos
+
+- Cursos gratuitos de IA do Sebrae: <https://agenciasebrae.com.br/inovacao-e-tecnologia/curso-on-line-gratuito-do-sebrae-desmitifica-ia-para-pequenos-negocios>
+- Perfil da Empresa no Google: <https://business.google.com/br/business-profile/>
+- WhatsApp Business (recursos do aplicativo): <https://whatsappbusiness.com/pt-br/products/business-app-features/>
+- ChatGPT: <https://chatgpt.com> · Gemini: <https://gemini.google.com> · Claude: <https://claude.ai> · Copilot: <https://copilot.microsoft.com> · Meta AI: <https://www.meta.ai>
+- Planilhas Google: <https://sheets.google.com>
+
+## Legislação
+
+- Lei Geral de Proteção de Dados (Lei 13.709/2018): <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>
+- Autoridade Nacional de Proteção de Dados (ANPD): <https://www.gov.br/anpd/>
+- Código de Defesa do Consumidor (Lei 8.078/1990): <https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm>
+
+## Tipografia
+
+- Inter e Sora, distribuídas pelo Google Fonts sob a SIL Open Font License 1.1: <https://fonts.google.com/specimen/Inter>, <https://fonts.google.com/specimen/Sora> e <https://openfontlicense.org>
 
 As pesquisas acima medem principalmente a percepção dos empresários, não ganhos comprovados em cada negócio. É exatamente por isso que este livro insiste em medir os seus próprios números.
 

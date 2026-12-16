@@ -8,5 +8,5 @@
 Gerar o PDF (precisa de pandoc, pdfunite e Playwright):
 
 ```
-AUTOR="Seu Nome" node build/build.mjs
+node build/build.mjs
 ```

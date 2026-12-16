@@ -8,7 +8,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const autor = process.env.AUTOR || 'Seu Nome';
+const autor = process.env.AUTOR || 'Davi Passos';
 const manus = join(root, 'manuscrito');
 const files = readdirSync(manus).filter(f => f.endsWith('.md')).sort().map(f => join(manus, f));
 const body = execFileSync('pandoc', ['-f', 'markdown+hard_line_breaks', '-t', 'html5', ...files], { encoding: 'utf8' })
