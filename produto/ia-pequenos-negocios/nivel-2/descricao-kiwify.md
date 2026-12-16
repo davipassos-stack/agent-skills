@@ -10,7 +10,7 @@
 **Garantia:** 7 dias
 
 ## Descrição curta
-A extensão do livro *IA para Pequenos Negócios*: um assistente de IA configurado para o seu negócio, automações gratuitas, decisões com os seus dados, playbooks por segmento e um plano de 90 dias. Com 4 planilhas prontas e testadas.
+A extensão do livro *IA para Pequenos Negócios em 10 Passos*: um assistente de IA configurado para o seu negócio, automações gratuitas, decisões com os seus dados, playbooks por segmento e um plano de 90 dias. Com 4 planilhas prontas e testadas.
 
 ## O que vem no arquivo
 - PDF de 36 páginas com 6 módulos

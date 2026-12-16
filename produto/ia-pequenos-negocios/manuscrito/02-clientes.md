@@ -1,7 +1,7 @@
-# Ser encontrado
+# Seja encontrado
 
 ::: {.meta}
-**Número que este capítulo melhora:** contatos novos por semana.
+**Número que este passo melhora:** contatos novos por semana.
 :::
 
 O pequeno negócio raramente perde cliente por falta de qualidade. Perde porque não é encontrado, não é lembrado ou não passa confiança.
@@ -40,7 +40,7 @@ Escreva uma resposta pública para esta avaliação: "[avaliação]". Agradeça,
 :::
 
 ::: {.box .warn}
-Nunca use IA para escrever avaliações falsas, nem pague por elas. Viola as regras do Google e é propaganda enganosa. Avaliação boa vem de pedir a quem gostou (capítulo 6).
+Nunca use IA para escrever avaliações falsas, nem pague por elas. Viola as regras do Google e é propaganda enganosa. Avaliação boa vem de pedir a quem gostou (passo 6).
 :::
 
 ## O que os clientes dizem

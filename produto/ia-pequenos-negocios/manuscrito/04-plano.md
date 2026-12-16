@@ -1,8 +1,8 @@
-# Plano de 30 dias
+# Siga o plano de 30 dias
 
 Este plano junta tudo em **30 dias, uma tarefa por dia, cerca de 30 minutos cada**. Os dias 7, 14, 21 e 28 são mais leves: é quando você fecha o painel da semana.
 
-A lógica é a do capítulo 3. A **semana 1 é a sua semana zero**: você mede o negócio como ele está e, enquanto isso, prepara os materiais sem mudar nada no atendimento. Da semana 2 em diante você aplica uma frente por semana. Nos dias 29 e 30 compara o antes e o depois e decide o próximo passo.
+A lógica é a do passo 3. A **semana 1 é a sua semana zero**: você mede o negócio como ele está e, enquanto isso, prepara os materiais sem mudar nada no atendimento. Da semana 2 em diante você aplica uma frente por semana. Nos dias 29 e 30 compara o antes e o depois e decide o próximo passo.
 
 Os dias não precisam ser seguidos. Se a semana apertar, pause e retome do dia em que parou. O dia 27 é um **dia coringa**, para pôr em dia a tarefa que ficou para trás.
 
@@ -10,7 +10,7 @@ Os dias não precisam ser seguidos. Se a semana apertar, pause e retome do dia e
 
 Nada muda no atendimento ainda: esta semana é a sua linha de base.
 
-| Dia | Tarefa | Capítulo |
+| Dia | Tarefa | Passo |
 |---|---|---|
 | 1 | Montar o painel de 5 números e começar a anotar | 3 |
 | 2 | Escrever a ficha do negócio | 2 |
@@ -22,7 +22,7 @@ Nada muda no atendimento ainda: esta semana é a sua linha de base.
 
 ## Semana 2: atendimento (dias 8 a 14)
 
-| Dia | Tarefa | Capítulo |
+| Dia | Tarefa | Passo |
 |---|---|---|
 | 8 | Revisar e cadastrar as respostas rápidas no WhatsApp Business | 5 |
 | 9 | Configurar saudação e ausência; revisar o catálogo | 5 |
@@ -36,7 +36,7 @@ Nada muda no atendimento ainda: esta semana é a sua linha de base.
 
 ## Semana 3: atrair e vender mais (dias 15 a 21)
 
-| Dia | Tarefa | Capítulo |
+| Dia | Tarefa | Passo |
 |---|---|---|
 | 15 | Gerar o calendário de posts do mês | 4 |
 | 16 | Gravar 2 vídeos curtos a partir dos roteiros e publicar o primeiro | 4 |
@@ -50,7 +50,7 @@ Nada muda no atendimento ainda: esta semana é a sua linha de base.
 
 ## Semana 4: fidelizar e organizar (dias 22 a 28)
 
-| Dia | Tarefa | Capítulo |
+| Dia | Tarefa | Passo |
 |---|---|---|
 | 22 | Criar as regras do programa de indicação | 6 |
 | 23 | Montar a planilha de caixa | 7 |
@@ -62,7 +62,7 @@ Nada muda no atendimento ainda: esta semana é a sua linha de base.
 
 ## Revisão (dias 29 e 30)
 
-| Dia | Tarefa | Capítulo |
+| Dia | Tarefa | Passo |
 |---|---|---|
 | 29 | Comparar a semana 1 com a semana 4 e pedir a segunda opinião da IA | 3 |
 | 30 | Decidir o que manter, ajustar e cortar, e escolher o próximo teste | 3 |
@@ -75,7 +75,7 @@ Aja como um consultor de pequenos negócios focado em resultados. Abaixo está o
 [cole o painel]
 :::
 
-Um aviso honesto: neste mês você mudou várias coisas ao mesmo tempo, então o painel mostra o efeito do conjunto, não de cada mudança. Por isso a decisão do dia 30 é escolher **um** próximo teste. Daí em diante o ciclo é o do capítulo 3: um teste por vez, painel toda semana, decisão a cada duas semanas. É esse hábito, mais do que qualquer ferramenta, que melhora o resultado com o tempo.
+Um aviso honesto: neste mês você mudou várias coisas ao mesmo tempo, então o painel mostra o efeito do conjunto, não de cada mudança. Por isso a decisão do dia 30 é escolher **um** próximo teste. Daí em diante o ciclo é o do passo 3: um teste por vez, painel toda semana, decisão a cada duas semanas. É esse hábito, mais do que qualquer ferramenta, que melhora o resultado com o tempo.
 
 ## Desafio 30 Dias: conclua o plano e ganhe o Nível 2
 

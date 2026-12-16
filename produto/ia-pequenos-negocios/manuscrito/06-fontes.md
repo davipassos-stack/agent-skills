@@ -31,5 +31,5 @@ Source Serif 4 e Inter, sob a SIL Open Font License 1.1: <https://openfontlicens
 ::: {.closing}
 **Agora é com você.**
 
-Abra o plano do capítulo 9 e comece pelo dia 1.
+Abra o plano do passo 9 e comece pelo dia 1.
 :::

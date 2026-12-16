@@ -4,7 +4,7 @@ Versão 2 · 16/12/2026 · Responsáveis: CMO (programa e mensagens), CFO (preç
 
 ## A ideia
 
-Quem compra o ebook entra no **Desafio 30 Dias**: segue o plano de 30 dias do capítulo 9, faz um check-in por semana mostrando o que aplicou e, ao concluir, **ganha acesso gratuito ao Nível 2**, uma extensão com conteúdo mais avançado que, fora do desafio, é vendida à parte.
+Quem compra o ebook entra no **Desafio 30 Dias**: segue o plano de 30 dias do passo 9, faz um check-in por semana mostrando o que aplicou e, ao concluir, **ganha acesso gratuito ao Nível 2**, uma extensão com conteúdo mais avançado que, fora do desafio, é vendida à parte.
 
 Por que funciona:
 - **Para o cliente:** dá um motivo para aplicar o livro até o fim, que é onde o resultado aparece.
@@ -27,8 +27,8 @@ A versão 1 tinha incoerências: o nome prometia 30 dias, mas o plano tinha 20 d
 
 Texto para a página do desafio, para o ebook e para a área do cliente.
 
-1. **Quem participa:** qualquer pessoa que comprou o ebook *IA para Pequenos Negócios*.
-2. **O plano:** os 30 dias do capítulo 9, uma tarefa por dia. Os dias não precisam ser seguidos.
+1. **Quem participa:** qualquer pessoa que comprou o ebook *IA para Pequenos Negócios em 10 Passos*.
+2. **O plano:** os 30 dias do passo 9, uma tarefa por dia. Os dias não precisam ser seguidos.
 3. **Check-ins:** 4, pelo formulário do desafio, nos dias 7, 14, 21 e 30 do plano.
 4. **O que vale um check-in:** pelo menos **5 tarefas** do bloco marcadas (a folga cobre o que não se aplica ao negócio) e a **aplicação da semana** preenchida:
    - Check-in 1: uma das respostas preparadas para as perguntas frequentes.
@@ -91,7 +91,7 @@ Aviso no topo do formulário: *"Não informe dados dos seus clientes. Seus dados
 ## Mensagens
 
 **Boas-vindas (junto com a entrega do ebook):**
-> Obrigado pela compra! Além do livro, você está no **Desafio 30 Dias**: siga o plano do capítulo 9 (uma tarefa de cerca de 30 minutos por dia), faça 4 check-ins rápidos, nos dias 7, 14, 21 e 30, e ganhe acesso gratuito ao **Nível 2**, com conteúdo avançado que é vendido à parte. Comece quando quiser pelo dia 1: baixe a planilha do desafio [link] e guarde o link do formulário [link]. Você tem até [data: compra + 60 dias] para concluir.
+> Obrigado pela compra! Além do livro, você está no **Desafio 30 Dias**: siga o plano do passo 9 (uma tarefa de cerca de 30 minutos por dia), faça 4 check-ins rápidos, nos dias 7, 14, 21 e 30, e ganhe acesso gratuito ao **Nível 2**, com conteúdo avançado que é vendido à parte. Comece quando quiser pelo dia 1: baixe a planilha do desafio [link] e guarde o link do formulário [link]. Você tem até [data: compra + 60 dias] para concluir.
 
 **Lembrete (7, 14, 21 e 30 dias depois da compra):**
 > Como está o Desafio 30 Dias? Se você já chegou ao dia [7/14/21/30] do plano, é hora do check-in [1/2/3/4]: [link]. Leva 3 minutos. Se ainda não começou, sem problema: comece hoje pelo dia 1. Você tem até [data].

@@ -23,7 +23,7 @@ a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
 h1, h2, h3 { font-family: var(--serif); color: var(--ink); line-height: 1.15; break-after: avoid; font-weight: 600; }
 h1 { break-before: page; font-size: 23pt; letter-spacing: -.01em; margin: 0 0 1.1em; padding-top: 2.2em; }
 h1:not(.unnumbered) { counter-increment: cap; }
-h1:not(.unnumbered)::before { content: "Capítulo " counter(cap); display: block; font-family: var(--sans); font-size: 7.6pt; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1em; }
+h1:not(.unnumbered)::before { content: "Passo " counter(cap); display: block; font-family: var(--sans); font-size: 7.6pt; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1em; }
 h1::after { content: ""; display: block; width: 100%; height: 0; border-bottom: .6pt solid var(--line); margin-top: .9em; }
 h2 { font-size: 13.5pt; margin: 1.6em 0 .45em; }
 h3 { font-size: 11pt; margin: 1.2em 0 .35em; }
@@ -88,16 +88,16 @@ ol { padding-left: 1.9em; }
 .cover { width: 148mm; height: 210mm; background: #1f4e45; color: #f4f1ea; padding: 15mm 15mm 13mm; display: flex; flex-direction: column; position: relative; overflow: hidden; }
 .cover-top { display: flex; justify-content: space-between; font-family: var(--sans); font-size: 7.4pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: rgba(244,241,234,.78); padding-bottom: 4mm; border-bottom: .6pt solid rgba(244,241,234,.35); }
 .cover-top p, .cover-foot p { display: contents; }
-.cover h1.cover-title { hyphens: none; color: #f4f1ea; font-size: 54pt; font-weight: 600; line-height: .98; letter-spacing: -.025em; margin: 15mm 0 7mm; padding: 0; border: 0; break-before: avoid; max-width: 112mm; }
+.cover h1.cover-title { hyphens: none; color: #f4f1ea; font-size: 47pt; font-weight: 600; line-height: .98; letter-spacing: -.025em; margin: 10mm 0 5mm; padding: 0; border: 0; break-before: avoid; max-width: 116mm; }
 .cover h1.cover-title::before, .cover h1.cover-title::after { display: none; }
 .cover .cv-ia { color: #e8b04a; }
-.cover-sub { hyphens: none; font-size: 12.6pt; line-height: 1.38; color: rgba(244,241,234,.9); max-width: 104mm; }
+.cover-sub { hyphens: none; font-size: 11.8pt; line-height: 1.38; color: rgba(244,241,234,.9); max-width: 104mm; }
 .cover-sub p { margin: 0; }
 .cover-card { margin-top: auto; background: #f4f1ea; color: #1f1e1b; border-radius: 1.5mm; padding: 5mm 5.5mm 3mm; font-family: var(--sans); }
 .cc-head, .cc-row { display: grid; grid-template-columns: 1fr 19mm 19mm; column-gap: 4mm; align-items: end; }
 .cc-head { font-size: 6.6pt; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #1f4e45; padding-bottom: 2.4mm; border-bottom: .8pt solid #1f4e45; }
 .cc-head span + span { text-align: center; letter-spacing: .06em; color: #6b675e; }
-.cc-row { font-size: 8.6pt; padding: 2.5mm 0 1.6mm; border-bottom: .4pt solid #dcd7cc; }
+.cc-row { font-size: 8.4pt; padding: 2.1mm 0 1.3mm; border-bottom: .4pt solid #dcd7cc; }
 .cc-row:last-child { border-bottom: 0; }
 .cc-row i { display: block; height: 3.6mm; border-bottom: .7pt solid #9a958a; }
 .cover-foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 7mm; font-family: var(--sans); }
@@ -113,3 +113,4 @@ h3 + p { font-family: var(--sans); font-size: 7.9pt; color: var(--muted); margin
 h3 + p em { font-style: normal; font-weight: 600; color: var(--ink); }
 h3 + p + .prompt { margin-top: 0; }
 .cover, .cover * { hyphens: manual !important; -webkit-hyphens: manual !important; }
+.cover .cv-passos { display: block; margin-top: 2.5mm; font-size: 27pt; font-style: italic; font-weight: 500; letter-spacing: -.01em; color: #e8b04a; }

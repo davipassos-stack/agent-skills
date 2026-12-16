@@ -15,11 +15,11 @@ const body = execFileSync('pandoc', ['-f', 'markdown+hard_line_breaks', '-t', 'h
   .replaceAll('AUTOR_PLACEHOLDER', autor)
   .replaceAll('LINK_DESAFIO_PLACEHOLDER', process.env.LINK_DESAFIO || 'na área de membros, junto com este PDF');
 
-const html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>IA para Pequenos Negócios</title>
+const html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>IA para Pequenos Negócios em 10 Passos</title>
 <link rel="stylesheet" href="estilo.css"></head><body>${body}
 <script>
   document.querySelectorAll('colgroup').forEach(c => c.remove());
-  // Sumário com numeração dos capítulos
+  // Sumário com numeração dos passos
   const p = [...document.querySelectorAll('p')].find(e => e.textContent.trim() === 'TOC_PLACEHOLDER');
   const ul = document.createElement('ul'); ul.className = 'toc'; let n = 0;
   document.querySelectorAll('h1:not(.unlisted)').forEach(h => {
@@ -45,7 +45,7 @@ await page.pdf({
   path: join(out, 'miolo.pdf'), width: '148mm', height: '210mm', printBackground: true,
   margin: { top: '17mm', right: '17mm', bottom: '19mm', left: '17mm' },
   displayHeaderFooter: true, headerTemplate: '<span></span>',
-  footerTemplate: '<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:6.5px;letter-spacing:.06em;color:#8b877d;padding:0 17mm;display:flex;justify-content:space-between"><span>IA PARA PEQUENOS NEGÓCIOS</span><span class="pageNumber"></span></div>',
+  footerTemplate: '<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:6.5px;letter-spacing:.06em;color:#8b877d;padding:0 17mm;display:flex;justify-content:space-between"><span>IA PARA PEQUENOS NEGÓCIOS EM 10 PASSOS</span><span class="pageNumber"></span></div>',
 });
 await browser.close();
 execFileSync('pdfunite', [join(out, 'capa.pdf'), join(out, 'miolo.pdf'), join(root, 'dist', 'IA-para-Pequenos-Negocios.pdf')]);

@@ -83,7 +83,7 @@ const CHECKINS = [
 function criarFormularioDesafio() {
   const form = FormApp.create('Desafio 30 Dias: check-in');
   form.setDescription(
-    'São 4 check-ins: nos dias 7, 14, 21 e 30 do plano do capítulo 9. Em cada um, marque pelo menos ' +
+    'São 4 check-ins: nos dias 7, 14, 21 e 30 do plano do passo 9. Em cada um, marque pelo menos ' +
     MINIMO_TAREFAS + ' tarefas feitas e mostre uma aplicação da semana. Espere pelo menos ' +
     DIAS_ENTRE_CHECKINS + ' dias entre um check-in e o seguinte e conclua em até 60 dias depois da compra. ' +
     'Quem conclui ganha acesso gratuito ao Nível 2.\n\n' +

@@ -1,7 +1,7 @@
-# Atender e vender pelo WhatsApp
+# Atenda e venda pelo WhatsApp
 
 ::: {.meta}
-**Número que este capítulo melhora:** conversão (e as horas que você passa respondendo).
+**Número que este passo melhora:** conversão (e as horas que você passa respondendo).
 :::
 
 Muita venda se perde na conversa: resposta demorada, preço sem clareza, orçamento que ninguém acompanha. Quase tudo isso se resolve numa tarde.
@@ -56,10 +56,10 @@ Antes de ligar, saiba de três coisas:
 - **Ele erra como qualquer IA.** A própria Meta avisa que as respostas podem conter informação incorreta. Só ligue depois de deixar catálogo, preços e horários impecáveis, e leia as conversas nos primeiros dias.
 - **O cliente precisa poder falar com gente.** O agente para quando você responde manualmente, e o cliente pode pedir atendimento humano. Avise na saudação que o primeiro atendimento é automático.
 
-# Clientes que voltam
+# Faça o cliente voltar
 
 ::: {.meta}
-**Números que este capítulo melhora:** ticket médio e clientes que voltaram.
+**Números que este passo melhora:** ticket médio e clientes que voltaram.
 :::
 
 Vender de novo para quem já confia em você custa menos do que conquistar alguém novo.
@@ -84,7 +84,7 @@ Todo negócio tem um ciclo de volta: corte a cada 30 ou 45 dias, revisão do car
 Meus clientes costumam voltar a cada [período]. Escreva 3 mensagens de lembrete para o WhatsApp, para quem não volta há esse tempo: uma simpática, uma sugerindo um horário e uma com um motivo extra para voltar, que eu vou definir. Até 3 linhas cada, sempre com uma forma fácil de pedir para não receber mais.
 :::
 
-Envie só para clientes que deram o número e aceitam receber suas mensagens (capítulo 8).
+Envie só para clientes que deram o número e aceitam receber suas mensagens (passo 8).
 
 ## Pós-venda e avaliação
 
@@ -102,10 +102,10 @@ Se você vende algo que se repete (aula, plano de lavagem do carro, cesta semana
 
 Para oferecer, o negócio precisa ter CNPJ (o MEI tem) e um banco ou instituição de pagamento que disponibilize o serviço. Pergunte ao seu. A IA pode ajudar a montar a oferta: "Transforme o meu serviço de [serviço] em um plano mensal com 2 opções de preço, o que inclui cada uma e as regras de cancelamento."
 
-# Contas e preço
+# Organize as contas e o preço
 
 ::: {.meta}
-**Número que este capítulo melhora:** as horas em tarefas administrativas, e a qualidade das suas decisões.
+**Número que este passo melhora:** as horas em tarefas administrativas, e a qualidade das suas decisões.
 :::
 
 Aqui a IA é uma analista que explica, organiza e aponta o que olhar. **A conta é com a planilha.** Use a IA para montar a planilha e explicar o resultado, nunca para fazer de cabeça a conta que decide seu preço.
@@ -138,7 +138,7 @@ A Padaria da Ana descobriu assim que o bolo de pote mais vendido quase não dava
 - **Mensagem difícil** (cobrança, negociação): descreva a situação e peça três versões, da mais cordial à mais firme.
 - **Rotina da equipe:** transforme o passo a passo de abertura ou fechamento num checklist com responsável e horário.
 
-# Cuidados que não são opcionais
+# Proteja o negócio e os clientes
 
 ## Dados dos clientes
 

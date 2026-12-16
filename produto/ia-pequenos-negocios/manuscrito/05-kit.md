@@ -1,6 +1,6 @@
-# 30 prompts essenciais
+# Use os 30 prompts essenciais
 
-Antes de cada prompt, cole a **ficha do negócio** (capítulo 2). Troque tudo o que está entre colchetes. Se a IA responder algo genérico, diga o que faltou e peça de novo: é uma conversa, não um pedido único.
+Antes de cada prompt, cole a **ficha do negócio** (passo 2). Troque tudo o que está entre colchetes. Se a IA responder algo genérico, diga o que faltou e peça de novo: é uma conversa, não um pedido único.
 
 Os marcados com ★ ligam a IA ao painel de 5 números ou a um cuidado deste livro. Todo prompt que mexe com dinheiro pede as fórmulas da planilha, nunca a conta de cabeça.
 

@@ -22,7 +22,7 @@ INPUT=PatternFill('solid', fgColor='FFF7E6'); CALC=PatternFill('solid', fgColor=
 wb=Workbook()
 # --- Como usar
 ws=wb.active; ws.title='Como usar'
-lines=[('Desafio 30 Dias — IA para Pequenos Negócios',T),('',None),
+lines=[('Desafio 30 Dias — IA para Pequenos Negócios em 10 Passos',T),('',None),
 ('Como usar esta planilha',B),
 ('1. Aba "Painel": na semana 1, só anote os números do jeito que o negócio funciona hoje (é a linha de base). Nas semanas 2 a 4, anote os números de cada semana.',None),
 ('2. Células em amarelo claro são para você preencher. Células em azul claro são calculadas automaticamente: não apague as fórmulas.',None),
@@ -91,7 +91,7 @@ p.freeze_panes='B5'
 q=wb.create_sheet('Plano 30 dias')
 q['A1']='Plano de 30 dias'; q['A1'].font=T
 q['A2']='Marque "Sim" quando concluir cada tarefa. Os dias não precisam ser seguidos.'
-for j,h in enumerate(['Check-in','Dia','Tarefa','Capítulo','Feito?'],1):
+for j,h in enumerate(['Check-in','Dia','Tarefa','Passo','Feito?'],1):
     c=q.cell(row=4,column=j,value=h); c.font=H; c.fill=HF; c.border=BOX
 temas=['Check-in 1 · dias 1–7 · medir e preparar','Check-in 2 · dias 8–14 · atendimento','Check-in 3 · dias 15–21 · atrair e vender mais','Check-in 4 · dias 22–30 · fidelizar, organizar e revisar']
 feitos_teste={0:7,1:6,2:5,3:4}  # no teste, o check-in 4 fica abaixo do mínimo

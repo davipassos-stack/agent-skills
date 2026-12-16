@@ -1,4 +1,4 @@
-# IA sem mistério
+# Entenda a IA sem mistério
 
 Uma ferramenta de IA como o ChatGPT, o Gemini ou a Meta AI é, na prática, **um assistente que escreve, resume e organiza muito rápido, mas não conhece o seu negócio e às vezes afirma coisas erradas com toda a segurança**.
 
@@ -38,9 +38,9 @@ Se você nunca usou, comece pelo celular:
 4. **Ajuste.** "Mais curto." "Menos formal." "Termine perguntando o dia da festa."
 5. **Mande uma foto.** Fotografe uma página do caderno de vendas (sem nomes de clientes) e peça para passar a limpo numa tabela.
 
-Com isso você já usou IA numa tarefa real do seu dia. Os próximos capítulos ensinam a fazer isso com método e a medir o efeito.
+Com isso você já usou IA numa tarefa real do seu dia. Os próximos passos ensinam a fazer isso com método e a medir o efeito.
 
-# Como pedir e qual ferramenta usar
+# Aprenda a pedir e escolha a ferramenta
 
 ## Escolha uma ferramenta
 
@@ -97,9 +97,9 @@ Não fazer: [ex.: não prometer entrega no mesmo dia]
 
 Algumas ferramentas guardam essas informações de forma permanente, em recursos chamados "instruções personalizadas", "memória" ou "projetos". Se a sua tiver, use.
 
-# O painel de 5 números
+# Monte o painel de 5 números
 
-Este é o capítulo mais importante e o mais pulado. Sem medir, você não sabe se a IA está ajudando ou só ocupando seu tempo de outro jeito.
+Este é o passo mais importante e o mais pulado. Sem medir, você não sabe se a IA está ajudando ou só ocupando seu tempo de outro jeito.
 
 ## Os cinco números
 
@@ -134,6 +134,6 @@ Mude **uma coisa** e espere **duas semanas** antes de concluir. Se você muda o 
 Na Oficina do Jorge:
 
 - **Semana zero:** 20 orçamentos, 7 aprovados. Conversão de 35%.
-- **Teste:** mandar, dois dias depois, uma mensagem de acompanhamento para todo orçamento sem resposta (capítulo 5).
+- **Teste:** mandar, dois dias depois, uma mensagem de acompanhamento para todo orçamento sem resposta (passo 5).
 - **Duas semanas depois:** 38 orçamentos, 16 aprovados. Conversão de 42%.
 - **Decisão:** manter e testar a próxima mudança.

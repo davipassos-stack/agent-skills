@@ -1,6 +1,6 @@
 # Cadastro do produto na Kiwify
 
-**Nome do produto:** IA para Pequenos Negócios
+**Nome do produto:** IA para Pequenos Negócios em 10 Passos
 **Tipo:** Ebook / arquivo (PDF)
 **Arquivo:** `produto/ia-pequenos-negocios/dist/IA-para-Pequenos-Negocios.pdf`
 **Preço:** R$ 37,00 (pendente de validação de margem com o CFO)
@@ -16,9 +16,7 @@ Guia prático para donos de pequenos negócios que ainda não usam IA: da primei
 Metade dos pequenos negócios já usa IA; a outra metade ainda não começou. Este ebook começa do zero, com a primeira conversa no celular, e ensina um método simples: meça 5 números, aplique a IA em um ponto por vez e compare.
 
 Inclui:
-- 9 capítulos curtos: primeiros passos, como pedir, painel de resultados, ser encontrado no Google (inclusive na busca com IA), WhatsApp e agentes de IA, clientes que voltam e Pix Automático, contas e preço, LGPD e golpes com voz clonada
-- 30 prompts essenciais, revisados e prontos para copiar
-- Plano de 30 dias
+- 10 passos curtos: primeiros passos, como pedir, painel de resultados, ser encontrado no Google (inclusive na busca com IA), WhatsApp e agentes de IA, clientes que voltam e Pix Automático, contas e preço, LGPD e golpes com voz clonada, plano de 30 dias e 30 prompts essenciais, revisados e prontos para copiar
 - Modelos de painel de resultados e ficha do negócio
 
 Sem programação e só com ferramentas gratuitas. Não promete faturamento: entrega um método para testar e medir o que funciona no seu negócio.

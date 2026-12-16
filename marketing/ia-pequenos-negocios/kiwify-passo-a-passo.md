@@ -33,10 +33,10 @@ Baseado na Central de Ajuda oficial da Kiwify (consultada em 16/12/2026). Se alg
 - [ ] Desconto para quem comprou o ebook: nas configurações do Nível 2, ativar o **desconto automático para compradores de outro produto**, escolhendo o ebook e **30%** (R$ 67 → R$ 46,90).
 - [ ] Concluintes do Desafio: aba **Alunos** → **Adicionar aluno** → nome, e-mail e grupo de acesso → Adicionar. É grátis e é assim que o prêmio é entregue.
 
-## 4. Produto principal "IA para Pequenos Negócios"
+## 4. Produto principal "IA para Pequenos Negócios em 10 Passos"
 
 - [ ] Produtos → Criar produto → pagamento **único** → entrega **Área de Membros da Kiwify**.
-- [ ] Nome: `IA para Pequenos Negócios`. Preço: **R$ 37,00**.
+- [ ] Nome: `IA para Pequenos Negócios em 10 Passos`. Preço: **R$ 37,00**.
 - [ ] Site: Instagram por enquanto. Descrição: `marketing/ia-pequenos-negocios/descricao-kiwify.md`.
 - [ ] Área de membros → módulo "Ebook" com `IA-para-Pequenos-Negocios.pdf`; módulo "Desafio 30 Dias" com `Planilha-Desafio-30-Dias.xlsx` e o link do formulário do desafio.
 - [ ] **Order bump:** nas configurações do produto, seção de order bump → adicionar o produto "30 Dias de Posts Prontos". Coloque o preço (R$ 17) no texto do bump, porque o checkout só mostra o total na hora de pagar.

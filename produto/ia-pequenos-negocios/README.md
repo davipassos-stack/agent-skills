@@ -1,4 +1,4 @@
-# Ebook "IA para Pequenos Negócios"
+# Ebook "IA para Pequenos Negócios em 10 Passos"
 
 - `manuscrito/` — texto em Markdown (edite aqui)
 - `build/` — estilo (CSS) e script de geração

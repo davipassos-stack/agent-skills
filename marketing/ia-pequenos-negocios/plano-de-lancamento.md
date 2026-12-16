@@ -1,4 +1,4 @@
-# Plano de lançamento na Kiwify — "IA para Pequenos Negócios"
+# Plano de lançamento na Kiwify — "IA para Pequenos Negócios em 10 Passos"
 
 Versão 1 · 16/12/2026 · Responsáveis: CMO (marketing), CFO (números), Data Analyst (métricas)
 
@@ -75,7 +75,7 @@ O melhor marketing deste livro é **usar o método dele em público**.
   - D-5: vídeo curto mostrando um prompt do kit funcionando ao vivo ("Custo da demora" ou "Auditor de conversa").
   - D-3: "Os 5 números que todo pequeno negócio deveria olhar toda semana" (carrossel com o painel).
   - Stories: bastidores da produção, enquete "você já usou IA no seu negócio?", caixinha de perguntas.
-- **Isca digital pelo WhatsApp:** "Mande QUERO que eu te envio grátis o capítulo 2 e 10 prompts". Quem pede entra numa lista de transmissão, **com aviso claro de que vai receber a mensagem de lançamento e pode sair a qualquer momento**. Isso coleta números de telefone, então a política de privacidade precisa ser atualizada antes.
+- **Isca digital pelo WhatsApp:** "Mande QUERO que eu te envio grátis o passo 2 e 10 prompts". Quem pede entra numa lista de transmissão, **com aviso claro de que vai receber a mensagem de lançamento e pode sair a qualquer momento**. Isso coleta números de telefone, então a política de privacidade precisa ser atualizada antes.
 - **Lista de aviso:** mensagem pessoal (não em massa) para conhecidos que têm negócio, avisando que o livro sai em D0 com preço de lançamento.
 - **Parceiros:** convidar 5 a 10 pessoas que falam com pequenos empresários (contadores, consultores, donos de grupos de comerciantes do bairro) para divulgar com link de afiliado e comissão de 40%. A Kiwify pode exigir um volume mínimo de vendas antes de listar o produto no marketplace público de afiliados; o convite direto não depende disso, mas **confirmar as regras de afiliação no site oficial**.
 
@@ -138,10 +138,10 @@ Próximas oportunidades, depois da validação: versão curta do livro na Amazon
 ## Textos prontos
 
 **Abertura (WhatsApp, D0):**
-> Oi, [nome]! Saiu o meu ebook *IA para Pequenos Negócios*. É um guia prático para usar IA gratuita no atendimento, no marketing e nas vendas, e medir o que realmente melhorou. Tem 30 prompts essenciais e um plano de 30 dias. Até [dia D+6] está por R$ 27: [link com UTM]. Se tiver qualquer dúvida, me chama aqui.
+> Oi, [nome]! Saiu o meu ebook *IA para Pequenos Negócios em 10 Passos*. É um guia prático para usar IA gratuita no atendimento, no marketing e nas vendas, e medir o que realmente melhorou. Tem 30 prompts essenciais e um plano de 30 dias. Até [dia D+6] está por R$ 27: [link com UTM]. Se tiver qualquer dúvida, me chama aqui.
 
 **Lembrete do último dia (WhatsApp, D+6):**
-> Passando só para avisar: hoje é o último dia do preço de lançamento do *IA para Pequenos Negócios* (R$ 27). Amanhã volta para R$ 37. [link]
+> Passando só para avisar: hoje é o último dia do preço de lançamento do *IA para Pequenos Negócios em 10 Passos* (R$ 27). Amanhã volta para R$ 37. [link]
 
 **Convite a parceiro:**
 > Oi, [nome]! Lancei um ebook prático de IA para pequenos negócios, sem promessas milagrosas: é um método para medir resultados com ferramentas gratuitas. Como você conversa com muitos donos de negócio, queria te convidar para indicar com link de afiliado, com 40% de comissão. Posso te mandar o livro para você avaliar antes?

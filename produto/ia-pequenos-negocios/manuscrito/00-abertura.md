@@ -3,7 +3,7 @@
 <span>Guia prático</span><span>Edição 2027</span>
 :::
 
-# <span class="cv-ia">IA</span> para Pequenos Negócios {.cover-title .unnumbered .unlisted}
+# <span class="cv-ia">IA</span> para Pequenos Negócios <span class="cv-passos">em 10 passos</span> {.cover-title .unnumbered .unlisted}
 
 ::: {.cover-sub}
 Atenda melhor, venda mais e saiba o que funcionou. Para quem ainda não usa inteligência artificial.
@@ -26,7 +26,7 @@ Atenda melhor, venda mais e saiba o que funcionou. Para quem ainda não usa inte
 :::
 
 ::: {.page .credits}
-**IA para Pequenos Negócios**
+**IA para Pequenos Negócios em 10 Passos**
 Para quem ainda não usa inteligência artificial e quer atender melhor, vender mais e saber o que funcionou
 
 Texto e autoria: AUTOR_PLACEHOLDER
@@ -68,7 +68,7 @@ Você não precisa saber programar nem pagar assinatura. Tudo funciona com vers�
 ::: {.box .tip}
 **Como ler**
 
-Leia os capítulos 1 a 3 em ordem. Depois vá direto ao que mais dói: falta de clientes (4), conversas que não viram venda (5), cliente que não volta (6) ou contas bagunçadas (7). O capítulo 9 junta tudo num plano de 30 dias. Os 30 prompts essenciais estão no final.
+O livro é dividido em 10 passos curtos. Faça os passos 1 a 3 em ordem. Depois vá direto ao que mais dói: falta de clientes (passo 4), conversas que não viram venda (5), cliente que não volta (6) ou contas bagunçadas (7). O passo 9 junta tudo num plano de 30 dias, e o passo 10 traz os 30 prompts essenciais.
 :::
 
 Três negócios fictícios, mas parecidos com os de verdade, vão aparecer nos exemplos:
