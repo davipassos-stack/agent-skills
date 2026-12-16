@@ -1,142 +1,169 @@
-# Vender mais para quem já é cliente
+# Atender e vender pelo WhatsApp
 
+::: {.meta}
+**Número que este capítulo melhora:** conversão (e as horas que você passa respondendo).
+:::
+
+Muita venda se perde na conversa: resposta demorada, preço sem clareza, orçamento que ninguém acompanha. Quase tudo isso se resolve numa tarde.
+
+## As respostas que você manda todo dia
+
+Liste as 10 perguntas que mais recebe. Se não souber de cabeça, role as conversas do último mês.
+
+::: {.box .prompt}
+[cole a ficha do negócio]
+
+Para cada pergunta abaixo, escreva uma resposta para o WhatsApp, simpática e objetiva, com até 4 linhas, terminando com um próximo passo: agendar, reservar ou mandar endereço. Use o meu jeito de falar.
+
+Perguntas: [liste as 10]
+:::
+
+Revise preços e prazos e cadastre cada uma como **resposta rápida** no WhatsApp Business: na hora, é só digitar a barra (/) e escolher.
+
+::: {.box .tip}
+**Termine com uma pergunta**
+
+"O corte custa R$ 80." encerra a conversa. "O corte custa R$ 80. Tenho quinta às 15h ou sábado às 10h, qual fica melhor?" leva ao agendamento.
+:::
+
+No mesmo aplicativo, configure a **saudação** para quem chama pela primeira vez (horário e um pedido para a pessoa já dizer o que precisa) e a **mensagem de ausência** para fora do horário. A IA escreve as duas em segundos.
+
+## Orçamento claro e acompanhado
+
+Na Oficina do Jorge, o orçamento era um áudio de dois minutos. O cliente não entendia e não comparava. Agora é assim:
+
+::: {.box .prompt}
+Transforme as anotações abaixo num orçamento para mandar pelo WhatsApp: o problema em linguagem simples, o que é urgente e o que pode esperar, uma lista de peças e mão de obra, total, prazo, garantia, formas de pagamento e uma pergunta final para aprovar. Use só os valores que eu passar.
+
+Anotações: [cole]
+:::
+
+Muito orçamento não é recusado, é esquecido. Prepare três mensagens de acompanhamento: **2, 7 e 15 dias** depois, educadas e sem pressão. Use etiquetas do WhatsApp Business ("Orçamento enviado", "Acompanhar", "Fechado") para não se perder, e anote no painel quantos voltaram.
+
+Para "tá caro" e "vou pensar", peça à IA as objeções mais comuns do seu ramo com respostas honestas, que mostrem o que está incluído no preço sem desmerecer ninguém e sem dar desconto como primeira saída.
+
+## Catálogo que vende
+
+"Bolo de cenoura, R$ 35" desperdiça a vitrine. Peça descrições de até 3 linhas que comecem pelo benefício, digam o que vem (tamanho, rendimento, duração) e terminem com o que ajuda a decidir ("serve 10 pessoas", "encomenda com 24 horas").
+
+## Agentes de IA no WhatsApp Business
+
+A novidade de 2026 é o atendimento feito pela própria IA. A Meta lançou o **Meta Business Agent**, um agente de IA dentro do WhatsApp Business que responde dúvidas, recomenda produtos e informa preços usando o catálogo e os horários que você cadastrou.
+
+Antes de ligar, saiba de três coisas:
+
+- **A liberação é gradual.** Segundo a central de ajuda do WhatsApp, por enquanto só algumas empresas, em alguns países, têm acesso. Se "Agente de IA" não aparece na aba Ferramentas, ainda não chegou para você; as respostas rápidas resolvem a maior parte enquanto isso.
+- **Ele erra como qualquer IA.** A própria Meta avisa que as respostas podem conter informação incorreta. Só ligue depois de deixar catálogo, preços e horários impecáveis, e leia as conversas nos primeiros dias.
+- **O cliente precisa poder falar com gente.** O agente para quando você responde manualmente, e o cliente pode pedir atendimento humano. Avise na saudação que o primeiro atendimento é automático.
+
+# Clientes que voltam
+
+::: {.meta}
 **Números que este capítulo melhora:** ticket médio e clientes que voltaram.
-
-Conquistar um cliente novo dá trabalho e custa dinheiro. Vender de novo para quem já confia em você é, quase sempre, o caminho mais curto para melhorar o resultado. A IA ajuda a criar ofertas, lembrar o cliente na hora certa e cuidar da relação.
-
-## 1. Combos e ofertas que aumentam o ticket médio
-
-::: {.box .prompt}
-[Ficha do negócio, com produtos e preços]
-
-Aja como um consultor de varejo para pequenos negócios. Sugira 5 combos ou ofertas que aumentem o valor médio de cada compra, sem reduzir minha margem de forma exagerada. Para cada um: nome atraente, o que inclui, preço sugerido, quanto o cliente economiza em relação a comprar separado, e a frase para oferecer no balcão ou no WhatsApp. Mostre as contas.
 :::
 
-**Confira as contas** em uma calculadora ou planilha. Depois escolha **um** combo e teste por duas semanas, olhando o ticket médio no painel.
+Vender de novo para quem já confia em você custa menos do que conquistar alguém novo.
 
-A Padaria da Ana testou o "Café da manhã de domingo" (pão, frios, suco e bolo para 4 pessoas), oferecido por reserva no sábado. Ela não precisou de desconto grande. O ganho veio da praticidade, e ela passou a saber de antemão quanto produzir.
-
-## 2. A oferta na hora certa
-
-O melhor momento de oferecer algo a mais é quando o cliente já decidiu comprar. Prepare frases curtas de "aproveite e leve":
+## Combo e oferta na hora certa
 
 ::: {.box .prompt}
-Escreva 10 frases curtas e naturais para oferecer um item complementar na hora da compra, no balcão ou no WhatsApp, para um [tipo de negócio]. Cada frase deve citar um item específico da minha lista, ser útil para o cliente e não soar como pressão. Lista: [produtos].
+[cole a ficha, com produtos, preços e custos]
+
+Sugira 5 combos que aumentem o valor de cada compra. Para cada um: nome, o que inclui e a frase para oferecer no balcão ou no WhatsApp. Para os preços, monte as fórmulas da planilha a partir dos meus custos, em vez de calcular de cabeça.
 :::
 
-## 3. Lembretes que trazem o cliente de volta
+Escolha **um** e teste por duas semanas. A Padaria da Ana testou o "Café de domingo para 4", por reserva no sábado. O cliente pagou pela praticidade, sem desconto grande, e ela passou a saber de véspera quanto produzir.
 
-Muitos negócios têm um "ciclo natural" de volta: corte de cabelo a cada 30 a 45 dias, revisão do carro a cada 6 meses ou 10 mil km, bolo de aniversário uma vez por ano. Quem lembra o cliente no momento certo fica com a venda.
+O melhor momento para oferecer algo a mais é quando o cliente já decidiu comprar. Tenha duas ou três frases de "aproveite e leve" que citem um item específico.
+
+## Lembrar na hora certa
+
+Todo negócio tem um ciclo de volta: corte a cada 30 ou 45 dias, revisão do carro a cada 6 meses, bolo de aniversário uma vez por ano. Quem lembra o cliente fica com a venda.
 
 ::: {.box .prompt}
-Meu negócio é [tipo] e meus clientes costumam voltar a cada [período]. Escreva 3 mensagens de lembrete para enviar pelo WhatsApp a quem não volta há [período]: uma lembrando com simpatia, uma com uma sugestão de horário, uma com um motivo extra para voltar (novidade ou condição especial que eu vou definir). Até 3 linhas cada. Inclua sempre uma forma fácil de a pessoa pedir para não receber mais mensagens.
+Meus clientes costumam voltar a cada [período]. Escreva 3 mensagens de lembrete para o WhatsApp, para quem não volta há esse tempo: uma simpática, uma sugerindo um horário e uma com um motivo extra para voltar, que eu vou definir. Até 3 linhas cada, sempre com uma forma fácil de pedir para não receber mais.
 :::
 
-Para saber quem lembrar, use etiquetas no WhatsApp Business ou uma lista simples na planilha (nome, último atendimento, próximo lembrete). Envie só para quem é seu cliente e aceita receber suas mensagens. Veja os cuidados com dados no capítulo 8.
+Envie só para clientes que deram o número e aceitam receber suas mensagens (capítulo 8).
 
-## 4. Pós-venda e pedido de avaliação
+## Pós-venda e avaliação
 
-Um "deu tudo certo?" no dia seguinte resolve problemas antes que virem reclamação pública e é o melhor momento para pedir uma avaliação real.
+Um "deu tudo certo?" no dia seguinte resolve problemas antes que virem reclamação pública. E é o melhor momento para pedir uma avaliação no Google, só a quem gostou.
 
 ::: {.box .prompt}
-Escreva uma mensagem de pós-venda para enviar no dia seguinte ao atendimento de um [tipo de negócio]. Pergunte se ficou tudo certo, deixe claro que posso resolver qualquer problema e, só se a pessoa estiver satisfeita, peça uma avaliação no Google com o link [link]. Até 4 linhas, tom próximo.
+Escreva uma mensagem para o dia seguinte ao atendimento: pergunte se ficou tudo certo, diga que posso resolver qualquer problema e, só se a pessoa estiver satisfeita, peça uma avaliação no Google com este link: [link]. Até 4 linhas, tom próximo.
 :::
 
-Mais avaliações reais e recentes ajudam o seu perfil no Google e alimentam o marketing do capítulo 4.
+Com indicação, a lógica é a mesma: regras simples, uma recompensa para quem indica e outra para quem é indicado, e controle numa planilha. Evite qualquer regra que pareça sorteio.
 
-## 5. Programa de indicação simples
+## Mensalidade sem cobrar todo mês
+
+Se você vende algo que se repete (aula, plano de lavagem do carro, cesta semanal, manutenção mensal), vale conhecer o **Pix Automático**, que funciona desde junho de 2025. O cliente autoriza uma vez no aplicativo do banco e o pagamento sai sozinho na data combinada, sem boleto e sem lembrete de cobrança.
+
+Para oferecer, o negócio precisa ter CNPJ (o MEI tem) e um banco ou instituição de pagamento que disponibilize o serviço. Pergunte ao seu. A IA pode ajudar a montar a oferta: "Transforme o meu serviço de [serviço] em um plano mensal com 2 opções de preço, o que inclui cada uma e as regras de cancelamento."
+
+# Contas e preço
+
+::: {.meta}
+**Número que este capítulo melhora:** as horas em tarefas administrativas, e a qualidade das suas decisões.
+:::
+
+Aqui a IA é uma analista que explica, organiza e aponta o que olhar. **A conta é com a planilha.** Use a IA para montar a planilha e explicar o resultado, nunca para fazer de cabeça a conta que decide seu preço.
+
+## Do caderno para a planilha
+
+Se o controle hoje é um caderno, a IA ajuda a passar a limpo: fotografe a página (sem nomes de clientes) e peça uma tabela com data, item, valor e forma de pagamento, marcando com "?" o que não der para ler. Confira contra o caderno antes de usar.
+
+Para começar a planilha de caixa:
 
 ::: {.box .prompt}
-Crie um programa de indicação simples para um [tipo de negócio] com orçamento pequeno. Regras claras em até 5 itens, recompensa para quem indica e para quem é indicado, como controlar em uma planilha e a mensagem para divulgar aos clientes atuais. Evite qualquer regra que pareça sorteio ou que exija autorização especial.
+Monte uma planilha de caixa mensal para um [tipo de negócio], com entradas por forma de pagamento (dinheiro, Pix, débito, crédito) e saídas por categoria (fornecedores, aluguel, salários, impostos, retirada do dono, outros), com saldo do dia e acumulado. Escreva as fórmulas do Planilhas Google em português e explique cada coluna em uma linha.
 :::
 
-## Resumo do capítulo
+Uma vez por mês, cole os totais por categoria e peça: para onde vai a maior parte do dinheiro, três gastos que merecem atenção e três perguntas para levar ao contador.
 
-Combos testados um de cada vez, oferta complementar na hora da compra, lembretes no ciclo natural de volta, pós-venda com pedido de avaliação real e indicação. Acompanhe ticket médio e clientes que voltaram.
+## O preço real
 
-# Gestão com números: caixa, preço e decisões
-
-**Número que este capítulo melhora:** horas em tarefas administrativas, e a qualidade das suas decisões.
-
-Aqui a IA funciona como um "analista" que explica, organiza e aponta o que olhar. Mas atenção dobrada: **conta é com a planilha, não com a IA**. Use a IA para montar a planilha, explicar fórmulas e interpretar resultados. Nunca para fazer de cabeça a conta que vai decidir seu preço.
-
-## 1. Organizando o caixa
-
-Se o seu controle hoje é um caderno, comece simples:
+Muito negócio vende bem e termina o mês sem dinheiro porque o preço não cobre todos os custos.
 
 ::: {.box .prompt}
-Aja como um consultor financeiro para microempresas. Monte a estrutura de uma planilha de fluxo de caixa mensal para um [tipo de negócio], separando entradas por forma de pagamento (dinheiro, Pix, cartão de débito, crédito) e saídas por categoria (fornecedores, aluguel, salários, impostos, retirada do dono, outros). Inclua saldo do dia e saldo acumulado. Escreva as fórmulas no padrão do Planilhas Google em português e explique cada coluna em uma linha.
+Me explique, como para quem nunca estudou finanças, como calcular o preço de [produto ou serviço] com custo direto, tempo, despesas fixas do mês, taxas de cartão e de aplicativos, impostos e margem. Depois monte um modelo de planilha com fórmulas, em que eu só preencha os valores.
 :::
 
-E, uma vez por mês, peça uma leitura:
+A Padaria da Ana descobriu assim que o bolo de pote mais vendido quase não dava lucro no aplicativo de entrega, por causa da taxa. Não tirou o produto: criou um preço para o aplicativo e passou a divulgar o pedido direto pelo WhatsApp.
 
-::: {.box .prompt}
-Abaixo está o resumo do meu caixa do último mês, por categoria. Me diga em linguagem simples: (1) para onde está indo a maior parte do dinheiro, (2) 3 gastos que merecem atenção, (3) 3 perguntas que eu deveria me fazer antes do próximo mês. Não faça recomendações sobre impostos; só aponte o que eu devo levar ao meu contador.
+## Papelada
 
-[cole os totais por categoria, sem dados de clientes]
-:::
+- **Contrato** (aluguel, fornecedor, maquininha): peça um resumo em tópicos com obrigações, multas, prazos e as cláusulas que merecem um advogado. Tire nomes, CPFs e endereços antes de colar.
+- **Mensagem difícil** (cobrança, negociação): descreva a situação e peça três versões, da mais cordial à mais firme.
+- **Rotina da equipe:** transforme o passo a passo de abertura ou fechamento num checklist com responsável e horário.
 
-## 2. Precificação: descubra se você está ganhando
+# Cuidados que não são opcionais
 
-Muitos pequenos negócios vendem bem e mesmo assim terminam o mês sem dinheiro, porque o preço não cobre todos os custos. Use a IA para entender o método, e a planilha para fazer a conta:
+## Dados dos clientes
 
-::: {.box .prompt}
-Me explique, como para quem nunca estudou finanças, como calcular o preço de venda de [produto/serviço] considerando custo direto (ingredientes/peças), custo do tempo, despesas fixas do mês, taxas de cartão e de aplicativos, impostos e margem de lucro. Depois monte um modelo de planilha com essas linhas e as fórmulas, em que eu só preencha os valores.
-:::
+A Lei Geral de Proteção de Dados (Lei 13.709/2018) vale também para o pequeno negócio. No uso de IA:
 
-A Padaria da Ana descobriu, com a planilha, que o bolo de pote mais vendido, quando vendido por aplicativo de entrega, quase não deixava lucro por causa da taxa. Ela não tirou o produto: criou um preço específico para o aplicativo e passou a divulgar o pedido direto pelo WhatsApp.
+- **Não cole dados pessoais sem necessidade.** A IA não precisa de nome, CPF, telefone ou endereço para escrever uma mensagem. Troque por "Cliente A".
+- **Cuidado redobrado com saúde.** Alergia, restrição alimentar e condição de saúde são dados sensíveis pela lei.
+- **Confira as configurações da ferramenta.** Muitas permitem desligar o uso das suas conversas para treinar a IA.
+- **Mensagem de divulgação só para quem aceitou**, sempre com um jeito fácil de sair da lista.
 
-## 3. Papelada sem dor de cabeça
+## Golpes com voz e imagem falsas
 
-- **Resumir contratos** (aluguel, fornecedor, maquininha): "Resuma este contrato em tópicos simples: obrigações minhas, obrigações da outra parte, multas, prazos e renovação. Liste cláusulas que merecem atenção de um advogado." Use para entender, não para decidir sozinho. Retire nomes, CPFs e endereços antes de colar.
-- **Escrever e-mails e cartas difíceis** (cobrança, negociação com fornecedor, reclamação): descreva a situação e peça três versões, da mais cordial à mais firme.
-- **Criar checklists e procedimentos**: "Transforme este passo a passo de abertura da loja em um checklist com responsável e horário." Funciona muito bem para treinar funcionários.
+A mesma tecnologia que escreve para você também imita vozes. Polícias e órgãos públicos têm alertado para golpes com **voz clonada**: alguém liga ou manda áudio com a voz de um parente, sócio ou fornecedor pedindo um Pix urgente.
 
-## 4. Decisões com método
+Combine uma regra com a família e a equipe:
 
-Antes de uma decisão importante (contratar, comprar um equipamento, abrir mais um dia), use a IA para pensar melhor, não para decidir por você:
+- **Pedido de dinheiro ou dado, sempre confirmado por outro canal.** Desligue e ligue de volta para o número que você já tinha.
+- **Uma palavra-código** que só vocês sabem, para emergências de verdade.
+- **Desconfie da pressa.** Urgência é a principal arma do golpe.
+- **Confirmação em duas etapas ligada no WhatsApp**, em Configurações > Conta.
 
-::: {.box .prompt}
-Estou pensando em [decisão]. Meu contexto: [números relevantes, situação]. Aja como um conselheiro de negócios crítico. Liste: (1) as perguntas que eu deveria responder antes de decidir, (2) os principais riscos, (3) uma forma de testar essa ideia pequeno, com pouco dinheiro, antes de me comprometer, (4) quais números eu devo acompanhar para saber se deu certo.
-:::
+Se cair num golpe, avise o banco na hora, guarde prints e registre boletim de ocorrência.
 
-## Resumo do capítulo
+## Revisão e honestidade
 
-Use a IA para montar planilhas, explicar métodos, resumir papéis e pensar decisões. Faça as contas na planilha e leve dúvidas de impostos ao contador.
+Antes de enviar qualquer texto feito com IA, confira: preço, prazo e condições estão certos? Tem algo inventado? Tem promessa que você não cumpre? Soa como você?
 
-# Cuidados obrigatórios: dados, revisão e transparência
-
-Usar IA com responsabilidade protege seus clientes, seu negócio e sua reputação. Este capítulo é curto, mas não é opcional.
-
-## 1. Dados pessoais dos clientes (LGPD)
-
-A Lei Geral de Proteção de Dados (Lei 13.709/2018) vale também para pequenos negócios. Na prática, para o uso de IA:
-
-- **Não cole dados pessoais nas ferramentas de IA sem necessidade.** Nome completo, CPF, telefone, endereço, dados de saúde e de pagamento não precisam estar no prompt para a IA escrever uma mensagem ou analisar um padrão. Troque por "Cliente A", "Cliente B".
-- **Dados sensíveis exigem cuidado redobrado.** Informações de saúde (ex.: alergias em um salão, restrições alimentares em uma padaria) são dados sensíveis pela lei.
-- **Confira as configurações da ferramenta.** Muitas ferramentas permitem desligar o uso das suas conversas para treinar os modelos. Procure essa opção nas configurações de privacidade e decida conscientemente.
-- **Mensagens de marketing só para quem aceitou.** Lembretes e promoções pelo WhatsApp devem ir para clientes que deram o número e concordam em receber, sempre com uma forma fácil de parar de receber.
-- **Guarde só o necessário.** Na sua planilha de clientes, mantenha apenas o que você usa.
-
-Em caso de dúvida, consulte um advogado ou o material do Sebrae e da Autoridade Nacional de Proteção de Dados (ANPD) sobre agentes de tratamento de pequeno porte.
-
-## 2. Revisão humana, sempre
-
-Antes de enviar qualquer texto gerado por IA, confira:
-
-- [ ] Preços, prazos e condições estão corretos?
-- [ ] Tem alguma informação inventada (lei, número, nome, endereço)?
-- [ ] Tem alguma promessa que eu não consigo cumprir?
-- [ ] Soa como eu, ou como um robô?
-- [ ] Está curto o suficiente para ser lido no celular?
-
-## 3. Transparência e honestidade
-
-- **Sem promessas enganosas.** O Código de Defesa do Consumidor proíbe publicidade enganosa. A IA tende a exagerar ("o melhor da cidade", "resultado garantido"). Corte os exageros.
-- **Sem avaliações ou depoimentos falsos.** Nunca.
-- **Imagens geradas por IA:** se você usar IA para criar imagens de divulgação, não as use para mostrar um produto diferente do que você entrega. Foto de produto deve ser do seu produto. Confira também os termos de uso da ferramenta para uso comercial.
-- **Atendimento automatizado:** se um dia você usar um robô para responder clientes, deixe claro que é um atendimento automático e ofereça a opção de falar com uma pessoa.
-
-## Resumo do capítulo
-
-Anonimize dados, revise tudo, não prometa o que não cumpre e não finja o que não é. Confiança é o ativo mais valioso de um pequeno negócio.
+O Código de Defesa do Consumidor proíbe publicidade enganosa, e a IA adora exagerar ("o melhor da cidade", "resultado garantido"). Corte. Foto de produto deve ser do seu produto. E se usar atendimento automático, diga que é automático e ofereça falar com uma pessoa.

@@ -1,12 +1,12 @@
 ::: {.cover}
 ::: {.cover-tag}
-GUIA PRÁTICO · 1ª EDIÇÃO
+Guia prático · edição 2027
 :::
 
 # IA para Pequenos Negócios {.cover-title .unnumbered .unlisted}
 
 ::: {.cover-sub}
-Como usar inteligência artificial gratuita para atender melhor, vender mais e medir cada resultado, sem saber programar
+Para quem ainda não usa inteligência artificial e quer atender melhor, vender mais e saber o que funcionou
 :::
 
 ::: {.cover-author}
@@ -16,19 +16,20 @@ AUTOR_PLACEHOLDER
 
 ::: {.page .credits}
 **IA para Pequenos Negócios**
-Como usar inteligência artificial gratuita para atender melhor, vender mais e medir cada resultado
+Para quem ainda não usa inteligência artificial e quer atender melhor, vender mais e saber o que funcionou
+
+Texto e autoria: AUTOR_PLACEHOLDER
+Pesquisa: feita com apoio de ferramentas de inteligência artificial e conferida nas fontes oficiais listadas no final.
 
 © 2026 AUTOR_PLACEHOLDER. Todos os direitos reservados. Nenhuma parte deste livro pode ser reproduzida ou distribuída sem autorização por escrito, exceto trechos curtos em resenhas, com citação da fonte.
 
-Conteúdo atualizado em dezembro de 2026. Ferramentas de inteligência artificial mudam rápido: nomes, limites dos planos gratuitos e telas podem ser diferentes quando você ler este livro. Os métodos continuam valendo.
+Atualizado em dezembro de 2026. Ferramentas de IA mudam rápido: nomes, telas e limites dos planos gratuitos podem estar diferentes quando você ler. O método continua valendo.
 
-ChatGPT, Gemini, Claude, Copilot, Meta AI, WhatsApp, Instagram, Google e demais nomes citados são marcas de seus respectivos donos. Eles aparecem aqui apenas para identificar as ferramentas. Este livro não tem vínculo, patrocínio ou endosso de nenhuma dessas empresas.
+ChatGPT, Gemini, Meta AI, WhatsApp, Instagram, Google e demais nomes citados são marcas de seus donos e aparecem só para identificar as ferramentas. Este livro não tem vínculo, patrocínio ou endosso de nenhuma dessas empresas.
 
-Este livro é educativo. Os exemplos de negócios são fictícios. Nenhum método aqui garante aumento de faturamento ou lucro: os resultados dependem do seu negócio, do seu mercado e da sua execução. As orientações sobre dados pessoais não substituem a consulta a um advogado ou contador.
+Os negócios dos exemplos são fictícios. Nenhum método aqui garante aumento de faturamento ou lucro. As orientações sobre dados pessoais não substituem um advogado ou contador.
 
-Este livro foi escrito com o apoio de ferramentas de inteligência artificial para pesquisa e rascunho, com revisão humana integral.
-
-Tipografia: Inter e Sora, ambas sob SIL Open Font License.
+Tipografia: Source Serif 4 e Inter, sob SIL Open Font License.
 :::
 
 ::: {.page .toc-page}
@@ -37,34 +38,30 @@ Tipografia: Inter e Sora, ambas sob SIL Open Font License.
 TOC_PLACEHOLDER
 :::
 
-# Antes de começar: por que medir é o que separa brincar de IA de ter resultado {.unnumbered}
+# Antes de começar {.unnumbered}
 
-Se você tem um pequeno negócio no Brasil, a chance de já ter usado inteligência artificial é grande. Uma pesquisa do Sebrae com o Meta Instituto de Pesquisa, feita com 7.182 donos de pequenos negócios entre 24 de março e 8 de maio de 2026, indicou que 52% tinham usado alguma ferramenta de IA nas duas semanas anteriores à entrevista.
+Metade dos donos de pequenos negócios no Brasil já experimentou inteligência artificial. Numa pesquisa do Sebrae com o Meta Instituto de Pesquisa, com 7.182 entrevistados entre março e maio de 2026, 52% tinham usado alguma ferramenta de IA nas duas semanas anteriores.
 
-Mas usar não é o mesmo que ter resultado. Uma pesquisa do Sebrae no Espírito Santo, também de 2026, mostrou que, entre os pequenos negócios que usam IA, 95,6% recorrem a chats e assistentes virtuais. O próprio Sebrae avalia que o uso ainda está concentrado em aplicações básicas: pergunta uma coisa ou outra, gera um texto de vez em quando, e para por aí.
+A outra metade ainda não. E mesmo entre quem usa, o uso costuma parar numa pergunta de vez em quando: o próprio Sebrae avalia que a IA nos pequenos negócios ainda está concentrada em aplicações básicas.
 
-É aí que está a oportunidade deste livro.
+Este livro foi feito para essas duas pessoas: quem nunca abriu uma ferramenta de IA e quem abriu, achou interessante, mas não viu diferença no caixa.
 
-Quando os pequenos empresários são perguntados sobre o maior benefício da IA, a resposta que mais aparece é **economia de tempo**: foi a primeira colocada entre as micro e pequenas empresas (34%) em pesquisa do Sebrae com a FGV IBRE publicada em janeiro de 2026. Tempo é ótimo. Mas tempo economizado só vira resultado se for usado em algo que traz cliente, venda ou lucro. E só dá para saber se isso aconteceu **medindo**.
+A proposta é simples:
 
-Por isso este livro tem um jeito próprio de trabalhar:
+1. **Medir** cinco números do negócio antes de mudar qualquer coisa.
+2. **Aplicar** a IA em um ponto por vez: ser encontrado, atender, vender de novo, organizar as contas.
+3. **Medir de novo** e decidir o que fica.
 
-1. **Primeiro você mede.** Antes de mudar qualquer coisa, você anota cinco números simples do seu negócio (capítulo 3).
-2. **Depois você aplica a IA em um ponto de cada vez.** Atrair clientes, converter orçamentos, vender mais para quem já compra, organizar as finanças.
-3. **Então você mede de novo.** Se o número melhorou, mantém. Se não melhorou, ajusta ou descarta.
-
-Você não precisa saber programar, nem pagar nenhuma assinatura. Tudo aqui funciona com versões gratuitas de ferramentas que você provavelmente já tem no celular.
+Você não precisa saber programar nem pagar assinatura. Tudo funciona com versões gratuitas, no celular.
 
 ::: {.box .tip}
-**Como ler este livro**
+**Como ler**
 
-Leia os capítulos 1 a 3 em ordem: eles são a base. Depois, vá direto ao capítulo do problema que mais dói hoje no seu negócio: falta de clientes (capítulo 4), orçamentos que não fecham (capítulo 5), ticket baixo ou clientes que não voltam (capítulo 6), ou bagunça nas contas (capítulo 7). O capítulo 9 traz um plano de 30 dias que junta tudo. O kit de 100 prompts está no final.
+Leia os capítulos 1 a 3 em ordem. Depois vá direto ao que mais dói: falta de clientes (4), conversas que não viram venda (5), cliente que não volta (6) ou contas bagunçadas (7). O capítulo 9 junta tudo num plano de 30 dias. Os 50 prompts essenciais estão no final.
 :::
 
-Ao longo do livro, vamos acompanhar três negócios fictícios, mas bem parecidos com os de verdade:
+Três negócios fictícios, mas parecidos com os de verdade, vão aparecer nos exemplos:
 
-- **Padaria da Ana**, em um bairro residencial, com balcão, encomendas pelo WhatsApp e Instagram.
-- **Studio Lúcia**, salão de beleza com duas cabeleireiras e uma manicure, agenda pelo WhatsApp.
+- **Padaria da Ana**, num bairro residencial, com balcão e encomendas pelo WhatsApp.
+- **Studio Lúcia**, salão com duas cabeleireiras e uma manicure, agenda pelo WhatsApp.
 - **Oficina do Jorge**, mecânica com três funcionários, que vive de orçamento.
-
-Vamos começar entendendo o que a IA faz bem e onde ela costuma errar.

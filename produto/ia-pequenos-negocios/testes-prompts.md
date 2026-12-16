@@ -77,3 +77,8 @@ Para cada ferramenta (ChatGPT e Gemini, versões gratuitas):
 - [ ] Conferir os 3 gabaritos acima.
 - [ ] Marcar qualquer prompt em que a ferramenta recusou, inventou dado ou ignorou o formato.
 - [ ] Ajustar no `manuscrito/05-kit.md` e gerar o PDF de novo.
+
+## Versão 2 do kit (dezembro de 2026): 50 prompts essenciais
+
+- 44 prompts vêm do kit testado acima, sem mudança de conteúdo (só renumerados). O antigo nº 95 trocou a menção à fórmula "P.C.T.F." pelas quatro perguntas do capítulo 2.
+- 6 prompts são novos e **ainda não passaram pela rubrica de teste**: Primeira conversa, Ficha por áudio, Caderno para planilha, Passo a passo no celular, Perguntas que a busca com IA faz e Isso é golpe?. Testar antes do lançamento nas ferramentas gratuitas (Meta AI, ChatGPT e Gemini), em especial o de foto, que depende de a ferramenta aceitar imagem.

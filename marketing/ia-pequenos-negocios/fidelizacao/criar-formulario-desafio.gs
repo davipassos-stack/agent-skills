@@ -68,7 +68,7 @@ const CHECKINS = [
       "Dia 22: Criar as regras do programa de indicação",
       "Dia 23: Montar a planilha de caixa",
       "Dia 24: Calcular o preço real de 3 produtos ou serviços principais",
-      "Dia 25: Revisar privacidade: configurações da ferramenta e lista de contatos",
+      "Dia 25: Revisar privacidade e combinar a regra contra golpes com a família e a equipe",
       "Dia 26: Ajustar respostas e mensagens com o que você aprendeu no mês",
       "Dia 27: Dia coringa: concluir a tarefa que ficou para trás",
       "Dia 28: Fechar o painel da semana 4",

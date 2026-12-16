@@ -55,7 +55,7 @@ Nada muda no atendimento ainda: esta semana é a sua linha de base.
 | 22 | Criar as regras do programa de indicação | 6 |
 | 23 | Montar a planilha de caixa | 7 |
 | 24 | Calcular o preço real de 3 produtos ou serviços principais | 7 |
-| 25 | Revisar privacidade: configurações da ferramenta e lista de contatos | 8 |
+| 25 | Revisar privacidade e combinar a regra contra golpes com a família e a equipe | 8 |
 | 26 | Ajustar respostas e mensagens com o que você aprendeu no mês | 5 |
 | 27 | Dia coringa: concluir a tarefa que ficou para trás | — |
 | 28 | Fechar o painel da semana 4 | 3 |

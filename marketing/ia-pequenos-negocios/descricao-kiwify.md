@@ -10,14 +10,14 @@
 **Página de obrigado / suporte:** davinevesoliveirapassos5@gmail.com
 
 ## Descrição curta (até ~300 caracteres)
-Guia prático para donos de pequenos negócios usarem IA gratuita no atendimento, no marketing, nas vendas e nas finanças, com um método simples para medir resultados. PDF com 63 páginas, 100 prompts prontos e plano de 30 dias.
+Guia prático para donos de pequenos negócios que ainda não usam IA: da primeira conversa no celular ao atendimento, às vendas e às contas, com um método simples para medir resultados. PDF com 43 páginas, 50 prompts essenciais e plano de 30 dias.
 
 ## Descrição longa
-Você já testou o ChatGPT, mas não sabe se o seu negócio melhorou? Este ebook ensina um método simples: meça 5 números, aplique a IA em um ponto de cada vez e compare.
+Metade dos pequenos negócios já usa IA; a outra metade ainda não começou. Este ebook começa do zero, com a primeira conversa no celular, e ensina um método simples: meça 5 números, aplique a IA em um ponto por vez e compare.
 
 Inclui:
-- 10 capítulos práticos (atendimento no WhatsApp, marketing, Perfil da Empresa no Google, vendas, finanças, LGPD)
-- Kit com 100 prompts prontos
+- 9 capítulos curtos: primeiros passos, como pedir, painel de resultados, ser encontrado no Google (inclusive na busca com IA), WhatsApp e agentes de IA, clientes que voltam e Pix Automático, contas e preço, LGPD e golpes com voz clonada
+- 50 prompts essenciais, testados
 - Plano de 30 dias
 - Modelos de painel de resultados e ficha do negócio
 

@@ -33,7 +33,7 @@ Cada capítulo: exemplo real de um negócio fictício (padaria, salão, oficina)
 ## Oferta
 | Item | Conteúdo |
 |---|---|
-| Produto principal | Ebook + **Kit com 100 prompts** prontos por área (PDF/Google Doc copiável) |
+| Produto principal | Ebook + **50 prompts essenciais** por área (versão 2, dez/2026; a versão 1 tinha 100) |
 | Bônus 1 | Planilha de controle de caixa e precificação |
 | Bônus 2 | Checklist "IA com segurança" (LGPD) |
 | Item extra no checkout | Pacote "30 dias de posts" por segmento (R$ 17) |

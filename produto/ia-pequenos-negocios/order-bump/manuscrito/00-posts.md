@@ -22,7 +22,7 @@ Complemento do livro *IA para Pequenos Negócios*
 
 Conteúdo atualizado em dezembro de 2026. Os exemplos são fictícios. Instagram, WhatsApp e Google são marcas de seus respectivos donos, citadas apenas para identificar as ferramentas.
 
-Escrito com apoio de ferramentas de IA, com revisão humana integral. Tipografia: Inter e Sora, sob SIL Open Font License.
+Texto e autoria: AUTOR_PLACEHOLDER. Pesquisa feita com apoio de ferramentas de IA. Tipografia: Inter e Sora, sob SIL Open Font License.
 :::
 
 ::: {.page .toc-page}

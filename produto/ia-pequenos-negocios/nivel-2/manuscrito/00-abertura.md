@@ -30,7 +30,7 @@ ChatGPT, Gemini, Claude, Copilot, Meta AI, WhatsApp, Google, Google Forms, Plani
 
 Material educativo. Os exemplos são fictícios. Nenhum método aqui garante aumento de faturamento ou lucro. As orientações sobre dados pessoais e impostos não substituem advogado ou contador.
 
-Escrito com apoio de ferramentas de IA para pesquisa e rascunho, com revisão humana integral.
+Texto e autoria: AUTOR_PLACEHOLDER. Pesquisa feita com apoio de ferramentas de IA e conferida nas fontes oficiais.
 
 Tipografia: Inter e Sora, sob SIL Open Font License.
 :::
