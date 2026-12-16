@@ -57,7 +57,7 @@ Você não precisa saber programar nem pagar assinatura. Tudo funciona com vers�
 ::: {.box .tip}
 **Como ler**
 
-Leia os capítulos 1 a 3 em ordem. Depois vá direto ao que mais dói: falta de clientes (4), conversas que não viram venda (5), cliente que não volta (6) ou contas bagunçadas (7). O capítulo 9 junta tudo num plano de 30 dias. Os 50 prompts essenciais estão no final.
+Leia os capítulos 1 a 3 em ordem. Depois vá direto ao que mais dói: falta de clientes (4), conversas que não viram venda (5), cliente que não volta (6) ou contas bagunçadas (7). O capítulo 9 junta tudo num plano de 30 dias. Os 30 prompts essenciais estão no final.
 :::
 
 Três negócios fictícios, mas parecidos com os de verdade, vão aparecer nos exemplos:

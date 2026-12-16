@@ -1,79 +1,265 @@
-# 50 prompts essenciais
+# 30 prompts essenciais
 
-Cole a **ficha do negócio** (capítulo 2) no início da conversa e depois o prompt. Troque o que está entre colchetes. Os marcados com **★** ligam a IA ao seu painel ou a um cuidado deste livro.
+Antes de cada prompt, cole a **ficha do negócio** (capítulo 2). Troque tudo o que está entre colchetes. Se a IA responder algo genérico, diga o que faltou e peça de novo: é uma conversa, não um pedido único.
 
-Os prompts foram testados com uma ficha de exemplo. Os que mexem com contas pedem as fórmulas da planilha, não o resultado de cabeça.
+Os marcados com ★ ligam a IA ao painel de 5 números ou a um cuidado deste livro. Todo prompt que mexe com dinheiro pede as fórmulas da planilha, nunca a conta de cabeça.
 
 ## Primeiros passos
 
-1. **★ Primeira conversa.** Sou dono de [tipo de negócio] e nunca usei IA. Me faça 5 perguntas, uma por vez, sobre a minha rotina. Depois, diga 3 tarefas em que você pode me ajudar já nesta semana, em ordem do que economiza mais tempo.
-2. **Ficha por áudio.** Vou contar por áudio como é o meu negócio. Organize o que eu disser nestes campos: negócio, o que vendo e preços, meu cliente, por que me escolhem, como eu falo, onde atendo, o que não fazer. Pergunte o que faltar.
-3. **★ Caderno para planilha.** Esta é a foto de uma página do meu caderno de vendas, sem nomes de clientes. Passe para uma tabela com data, item, quantidade, valor e forma de pagamento. Marque com "?" o que não der para ler e some cada coluna com fórmula, não de cabeça.
-4. **Passo a passo no celular.** Explique como [fazer tal coisa no WhatsApp Business, no Google ou na planilha] em até 6 passos, para quem nunca fez, dizendo o nome exato de cada botão. Se a tela puder ter mudado, avise.
+### 1. ★ Primeira conversa
 
-## Painel e testes
+*Quando usar:* no primeiro dia, para descobrir por onde começar.
 
-5. **★ Onde a IA dá mais retorno.** Estas são as tarefas que faço toda semana e quanto tempo cada uma leva: [lista com horas]. Classifique em tabela quais a IA pode acelerar muito, pouco ou nada, estime quanto tempo eu economizaria em cada uma (diga que é estimativa) e me diga por quais 3 começar.
-6. **★ Montar o painel.** Monte a estrutura do meu painel semanal com estes 5 números: [números]. Diga o nome das colunas, quais são fórmulas e escreva as fórmulas no padrão do Planilhas Google em português, com a linha 2 sendo a primeira semana.
-7. **★ Leitura da semana.** Estes são os números do meu painel desta semana e da anterior: [cole]. Escreva um resumo de 5 linhas: o que subiu, o que caiu, um possível motivo para cada mudança (marque como hipótese) e uma pergunta que eu devo investigar.
-8. **★ Planejar um teste.** Quero melhorar [número do painel]. Proponha 3 testes de duas semanas, cada um com: o que mudar, como medir, o que conta como "funcionou" e o que pode atrapalhar a leitura (feriado, clima, dia de pagamento). Recomende um para começar.
-9. **★ Revisão do mês.** Este é o meu painel das últimas semanas, com a coluna "o que mudei": [cole]. Diga quais mudanças parecem ter ajudado, onde os dados são poucos para concluir e qual deve ser o próximo teste. Se nada melhorou, diga.
-10. **★ Custo da demora.** Neste mês recebi [número] pedidos de orçamento, respondi em média em [tempo] e fechei [número]. Monte uma planilha simples, com fórmulas, que mostre quanto faturamento eu deixo de ganhar a cada 1 ponto percentual de conversão perdido, considerando meu ticket médio de R$ [valor].
+::: {.box .prompt}
+Tenho um [tipo de negócio] em [bairro, cidade] e nunca usei inteligência artificial. Me faça 5 perguntas sobre a minha rotina, uma de cada vez, esperando a minha resposta. Depois, me diga 3 tarefas em que você pode me ajudar já nesta semana, da que economiza mais tempo para a que economiza menos, com um exemplo de pedido para cada uma.
+:::
+
+### 2. Ficha do negócio por áudio
+
+*Quando usar:* para montar a ficha sem digitar.
+
+::: {.box .prompt}
+Vou te contar por áudio como é o meu negócio. Organize o que eu disser nestes campos: meu negócio; o que vendo, com preços; meu cliente; por que me escolhem; como eu falo; onde atendo; o que não fazer. Não invente nada que eu não disse. No fim, me pergunte o que ficou faltando, um campo por vez.
+:::
+
+### 3. ★ Do caderno para a planilha
+
+*Quando usar:* para passar as vendas anotadas à mão para o painel.
+
+::: {.box .prompt}
+Esta é a foto de uma página do meu caderno de vendas (sem nomes de clientes). Passe para uma tabela com as colunas: data, item, quantidade, valor e forma de pagamento. Marque com "?" o que não der para ler, em vez de adivinhar. No fim, escreva as fórmulas do Planilhas Google em português para somar o total do dia e o total por forma de pagamento.
+:::
+
+## Painel e decisões
+
+### 4. ★ Onde a IA ajuda mais
+
+*Quando usar:* para escolher as 3 primeiras tarefas a mudar.
+
+::: {.box .prompt}
+Estas são as tarefas que faço toda semana e quanto tempo cada uma leva: [lista com horas]. Monte uma tabela dizendo se a IA pode acelerar cada uma muito, pouco ou nada, e quantas horas eu economizaria (deixe claro que é estimativa). Termine dizendo por quais 3 tarefas eu devo começar e por quê, em uma linha cada.
+:::
+
+### 5. ★ Montar o painel
+
+*Quando usar:* na semana zero.
+
+::: {.box .prompt}
+Monte a planilha semanal do meu painel com estes números: [horas em tarefas repetitivas, contatos novos, atendimentos, vendas, faturamento, clientes que voltaram]. Inclua colunas calculadas para ticket médio e conversão e uma coluna "o que mudei nesta semana". Diga o nome de cada coluna, quais são fórmulas e escreva as fórmulas do Planilhas Google em português, sendo a linha 2 a primeira semana.
+:::
+
+### 6. ★ Leitura da semana
+
+*Quando usar:* toda semana, ao fechar o painel.
+
+::: {.box .prompt}
+Estes são os números do meu painel desta semana e da anterior: [cole]. Escreva um resumo de até 5 linhas: o que subiu, o que caiu e um possível motivo para cada mudança, marcado como hipótese. Termine com uma única pergunta que eu deveria investigar na próxima semana.
+:::
+
+### 7. ★ Revisão do mês
+
+*Quando usar:* no dia 29 do plano e depois uma vez por mês.
+
+::: {.box .prompt}
+Este é o meu painel das últimas semanas, com a coluna "o que mudei": [cole]. Diga quais mudanças parecem ter ajudado cada número, onde há poucos dados para concluir e qual deve ser o meu próximo teste, com o que mudar, por quanto tempo e o que conta como "funcionou". Se nada melhorou, diga isso com clareza.
+:::
 
 ## Ser encontrado
 
-11. **★ Perguntas que a busca com IA faz.** Quais perguntas uma pessoa faria ao Google ou a um assistente de IA ao procurar um [tipo de negócio] em [bairro, cidade]? Liste 10 e diga quais o meu Perfil da Empresa no Google e a minha ficha já respondem: [ficha].
-12. **Calendário do mês.** Monte um calendário de 12 posts para o Instagram no próximo mês: 4 de bastidores, 3 de produto com preço, 3 de dicas úteis e 2 de prova social (avaliações reais que vou fornecer). Para cada um: dia, formato, ideia em uma frase e legenda de até 5 linhas.
-13. **Roteiros de vídeo curto.** Escreva 5 roteiros de até 30 segundos sobre [tema], com gancho nos 3 primeiros segundos, 3 cenas simples para gravar no celular, o texto falado e uma chamada final.
-14. **Descrição do perfil.** Escreva a descrição do meu Perfil da Empresa no Google com até 700 caracteres, citando naturalmente o tipo de negócio, o bairro, a cidade, os serviços principais e o diferencial. Sem exageros.
-15. **★ Auditoria do perfil.** Estas são as informações que estão hoje no meu Perfil da Empresa no Google: [cole descrição, categorias, horários, número de fotos e de avaliações]. Faça um checklist do que está faltando ou fraco, em ordem de prioridade.
-16. **Resposta a avaliação negativa.** Responda publicamente esta avaliação: reconheça o problema sem se justificar demais, diga o que foi feito e convide para conversar em particular. Até 4 linhas, sem dados pessoais: [avaliação].
-17. **★ Mineração de avaliações.** Analise estas avaliações (minhas e de concorrentes da região, sem nomes) e me entregue em tabela os 5 elogios e as 5 reclamações mais frequentes, com quantas vezes cada um aparece. Depois, sugira 3 mudanças práticas e 3 mensagens de marketing baseadas nisso: [avaliações].
-18. **Pedido de avaliação.** Escreva uma mensagem para pedir avaliação no Google a um cliente satisfeito, com o link [link], simples e sem pressão.
+### 8. ★ O que a busca com IA pergunta
+
+*Quando usar:* para preparar o perfil para o Google e para os assistentes de IA.
+
+::: {.box .prompt}
+Quais perguntas uma pessoa faria ao Google ou a um assistente de IA ao procurar um [tipo de negócio] em [bairro, cidade]? Liste as 10 mais prováveis. Depois, com base na minha ficha, marque quais eu já respondo e, para as que faltam, escreva uma resposta curta e verdadeira que eu possa publicar no meu perfil ou nas redes. Use só informações da ficha.
+:::
+
+### 9. Descrição do Perfil da Empresa no Google
+
+*Quando usar:* ao criar ou revisar o perfil.
+
+::: {.box .prompt}
+Escreva a descrição do meu Perfil da Empresa no Google, com até 700 caracteres. Cite com naturalidade o tipo de negócio, o bairro, a cidade, os principais serviços e o meu diferencial. Sem exageros, sem promessas e sem palavras em maiúsculas. Me dê 2 versões para eu escolher.
+:::
+
+### 10. ★ O que os clientes dizem
+
+*Quando usar:* uma vez, antes de mexer na divulgação, e depois a cada 3 meses.
+
+::: {.box .prompt}
+Abaixo estão avaliações de clientes de [tipo de negócio] da minha região, minhas e de concorrentes, sem nomes. Monte uma tabela com os 5 elogios e as 5 reclamações mais frequentes e quantas vezes cada um aparece. Depois, sugira 3 mudanças práticas no meu atendimento e 3 frases para a minha divulgação, usando as palavras dos próprios clientes.
+
+[cole as avaliações]
+:::
+
+### 11. Resposta a avaliação ruim
+
+*Quando usar:* sempre que chegar uma avaliação negativa.
+
+::: {.box .prompt}
+Escreva uma resposta pública para esta avaliação: "[avaliação]". O que aconteceu de verdade: [sua versão em uma linha]. Agradeça, reconheça o problema sem se justificar demais, diga o que foi feito para resolver e convide a pessoa a falar comigo pelo [canal]. Até 4 linhas, educado, sem citar dados pessoais do cliente.
+:::
+
+### 12. Calendário de posts do mês
+
+*Quando usar:* no começo de cada mês.
+
+::: {.box .prompt}
+Monte um calendário de 12 posts para o Instagram no próximo mês, 3 por semana: 4 de bastidores, 3 de produto ou serviço com preço, 3 de dicas úteis para o meu cliente e 2 com avaliações reais que eu vou fornecer. Para cada post: dia, formato (foto, carrossel ou vídeo curto), ideia em uma frase e legenda de até 5 linhas terminando com uma pergunta fácil de responder no WhatsApp. Considere as datas comemorativas do mês que combinam com o meu negócio.
+:::
 
 ## WhatsApp e vendas
 
-19. **Manual de respostas.** Para cada pergunta abaixo, escreva uma resposta pronta de até 4 linhas que termine com um próximo passo (agendar, reservar, mandar endereço): [10 perguntas frequentes].
-20. **Saudação.** Escreva uma mensagem de saudação para quem chama pela primeira vez, com até 3 linhas, horário de atendimento e um pedido para a pessoa já dizer o que precisa.
-21. **Ausência.** Escreva uma mensagem para fora do horário dizendo quando vou responder e com o link do catálogo.
-22. **★ Auditor de conversa.** Esta é uma conversa de WhatsApp que não virou venda (troquei os nomes): [cole]. Aponte em que momento o cliente esfriou, o que eu poderia ter respondido diferente e reescreva as minhas 2 piores mensagens.
-23. **★ Combate às faltas.** Meus clientes faltam em cerca de [número] de cada 10 agendamentos. Proponha uma política simples de confirmação e remarcação, as mensagens de véspera e do dia, e como medir se as faltas caíram.
-24. **Orçamento claro.** Transforme estas anotações em um orçamento para WhatsApp: problema em linguagem simples, o que é urgente e o que pode esperar, tabela de itens, total, prazo, garantia, formas de pagamento e uma pergunta final. Use só os valores que eu passar: [anotações].
-25. **Acompanhamento de orçamento.** Escreva 3 mensagens para orçamento sem resposta: 2, 7 e 15 dias depois. Tom educado, sem pressão, até 3 linhas cada.
-26. **Mapa de objeções.** Liste as 6 objeções mais comuns de clientes de [tipo de negócio] e, para cada uma, uma resposta honesta que reforce o valor sem desmerecer concorrentes e sem dar desconto como primeira saída.
-27. **★ Por que não fechou.** Escreva uma mensagem curta e respeitosa para perguntar a quem não fechou o orçamento qual foi o motivo, com 4 opções para a pessoa só responder o número. Depois, explique como anotar as respostas para descobrir meu principal motivo de perda.
-28. **Treino de atendimento.** Você será um cliente desconfiado interessado em [serviço]. Faça uma pergunta por vez e espere minha resposta. Depois de 6 trocas, saia do personagem e me dê nota de 0 a 10, com 3 pontos fortes e 3 a melhorar.
+### 13. Respostas para as perguntas de sempre
 
-## Catálogo
+*Quando usar:* para criar as respostas rápidas do WhatsApp Business.
 
-29. **Descrições do catálogo.** Escreva descrições de até 3 linhas para estes itens, começando pelo benefício, incluindo o que vem no produto e terminando com uma informação que ajude a decidir: [itens].
-30. **★ Cliente oculto do catálogo.** Leia meu catálogo como se fosse um cliente novo com pressa: [cole]. Liste o que gera dúvida, o que falta para decidir a compra e quais 3 itens eu deveria destacar primeiro.
+::: {.box .prompt}
+Estas são as 10 perguntas que mais recebo no WhatsApp: [liste]. Para cada uma, escreva uma resposta pronta de até 4 linhas, no meu jeito de falar, que termine com um próximo passo: agendar, reservar, pedir o endereço ou mandar o catálogo. Use só os preços e prazos da ficha; onde faltar informação, escreva [CONFERIR].
+:::
+
+### 14. Saudação e ausência
+
+*Quando usar:* ao configurar o WhatsApp Business.
+
+::: {.box .prompt}
+Escreva duas mensagens para o WhatsApp Business do meu negócio. A primeira, de saudação, para quem chama pela primeira vez: até 3 linhas, com boas-vindas, horário de atendimento e um pedido para a pessoa já dizer o que precisa. A segunda, de ausência, para fora do horário: diga quando vou responder e deixe o link do catálogo: [link].
+:::
+
+### 15. Orçamento claro
+
+*Quando usar:* em todo orçamento enviado por mensagem.
+
+::: {.box .prompt}
+Transforme estas anotações num orçamento para mandar pelo WhatsApp: [anotações]. Estrutura: saudação com o nome do cliente; o problema em linguagem simples; o que é urgente e o que pode esperar; lista de itens com valor; total; prazo; garantia; formas de pagamento; uma pergunta final para aprovar. Use só os valores que eu passei e não acrescente serviço.
+:::
+
+### 16. ★ Acompanhamento de orçamento
+
+*Quando usar:* para todo orçamento que ficou sem resposta.
+
+::: {.box .prompt}
+Escreva 3 mensagens para quem pediu orçamento de [serviço] e não respondeu: uma para 2 dias depois, uma para 7 e uma para 15. Tom educado e sem pressão, até 3 linhas cada, todas terminando com uma pergunta simples. A de 15 dias deve deixar a porta aberta sem insistir. Diga também como anotar no painel quantos orçamentos voltaram por causa delas.
+:::
+
+### 17. "Tá caro" e "vou pensar"
+
+*Quando usar:* para não improvisar nem dar desconto na hora.
+
+::: {.box .prompt}
+Liste as 6 objeções mais comuns de clientes de [tipo de negócio]. Para cada uma, escreva uma resposta curta e honesta que mostre o que está incluído no meu preço (use a ficha), sem desmerecer concorrentes e sem oferecer desconto como primeira saída, e uma pergunta para entender a objeção de verdade.
+:::
+
+### 18. ★ Por que não fechou
+
+*Quando usar:* para descobrir o principal motivo de perda de vendas.
+
+::: {.box .prompt}
+Escreva uma mensagem curta e respeitosa para quem não fechou o orçamento comigo, perguntando o motivo, com 4 opções para a pessoa só responder o número (por exemplo: preço, prazo, já resolveu, outro). Depois, me mostre como anotar as respostas numa planilha e como saber, depois de 20 respostas, qual é o meu principal motivo de perda.
+:::
 
 ## Clientes que voltam
 
-31. **Combos.** Sugira 5 combos que aumentem o valor de cada compra, com nome, o que inclui e a frase para oferecer. Para os preços, monte as fórmulas na planilha a partir dos meus custos: [produtos, preços e custos].
-32. **★ Desconto que vale a pena.** Explique, com fórmulas de planilha, quanto eu precisaria vender a mais para manter o mesmo lucro se der [porcentagem] de desconto, considerando minha margem atual de [porcentagem]. Mostre um exemplo com os meus números.
-33. **Lembrete de volta.** Meus clientes costumam voltar a cada [período]. Escreva 3 mensagens de lembrete para quem não volta há esse tempo, com uma forma fácil de pedir para não receber mais mensagens.
-34. **★ Reativação por tempo sem comprar.** Monte uma régua de reativação para clientes que não compram há 30, 60 e 90 dias, com uma mensagem diferente para cada faixa e o número do painel que devo acompanhar.
-35. **Pós-venda.** Escreva uma mensagem para o dia seguinte ao atendimento, perguntando se ficou tudo certo e, só se a pessoa estiver satisfeita, pedindo avaliação no Google com o link [link].
-36. **Programa de indicação.** Crie um programa de indicação simples, com regras em até 5 itens, recompensa para quem indica e para quem é indicado, controle em planilha e mensagem de divulgação. Evite regras que pareçam sorteio.
+### 19. ★ Combo que aumenta o ticket
+
+*Quando usar:* para testar uma oferta por duas semanas.
+
+::: {.box .prompt}
+Estes são meus produtos, com preço de venda e custo: [lista]. Sugira 5 combos que aumentem o valor de cada compra, cada um com nome, o que inclui e a frase para oferecer no balcão ou no WhatsApp. Não calcule de cabeça: monte as fórmulas do Planilhas Google em português para o preço do combo e a margem de cada um. Recomende um para testar primeiro.
+:::
+
+### 20. Lembrete para voltar
+
+*Quando usar:* para quem não volta há mais tempo que o normal.
+
+::: {.box .prompt}
+Meus clientes costumam voltar a cada [período]. Escreva 3 mensagens de lembrete para o WhatsApp, para quem não volta há esse tempo: uma simpática, uma sugerindo um horário e uma com um motivo extra para voltar ([novidade ou condição que eu defini]). Até 3 linhas cada, todas com uma forma fácil de pedir para não receber mais.
+:::
+
+### 21. Pós-venda com pedido de avaliação
+
+*Quando usar:* no dia seguinte a cada atendimento.
+
+::: {.box .prompt}
+Escreva uma mensagem para mandar no dia seguinte ao atendimento. Pergunte se ficou tudo certo e diga que posso resolver qualquer problema. Escreva também uma segunda mensagem, só para quem responder que gostou, pedindo uma avaliação no Google com este link: [link]. Até 4 linhas cada, tom próximo, sem pressão.
+:::
+
+### 22. Programa de indicação
+
+*Quando usar:* quando já houver clientes satisfeitos.
+
+::: {.box .prompt}
+Crie um programa de indicação para o meu negócio, com orçamento pequeno: regras em até 5 itens, uma recompensa para quem indica e outra para quem é indicado, como controlar numa planilha simples e a mensagem para divulgar aos clientes. Evite qualquer regra que pareça sorteio.
+:::
 
 ## Contas e preço
 
-37. **Fluxo de caixa.** Monte a estrutura de uma planilha de fluxo de caixa mensal, com entradas por forma de pagamento e saídas por categoria, saldo diário e acumulado, com fórmulas do Planilhas Google em português.
-38. **Preço de venda.** Explique, para quem nunca estudou finanças, como calcular o preço de [produto/serviço] com custo direto, tempo, despesas fixas, taxas, impostos e margem, e monte o modelo de planilha em que eu só preencha os valores.
-39. **★ Preço por canal.** Vendo [produto] no balcão, no WhatsApp e em [aplicativo de entrega]. Monte uma planilha com fórmulas que mostre a margem em cada canal, considerando as taxas de cada um: [taxas]. Me diga o que observar no resultado.
-40. **Leitura do caixa.** Analise este resumo de gastos por categoria e aponte para onde vai a maior parte do dinheiro, 3 pontos de atenção e 3 perguntas para eu fazer antes do próximo mês: [totais, sem dados de clientes].
-41. **Perguntas para o contador.** Liste as perguntas que devo levar ao meu contador sobre [assunto], explicando em uma linha por que cada uma importa. Não dê a resposta como definitiva.
-42. **Cobrança educada.** Escreva uma mensagem de cobrança para um cliente com pagamento atrasado há [dias], firme e respeitosa, com uma opção de acordo.
+### 23. Planilha de caixa
 
-## Rotina, documentos e segurança
+*Quando usar:* para sair do caderno.
 
-43. **★ Isso é golpe?** Recebi esta mensagem pedindo pagamento ou dados (tirei os dados pessoais): [cole]. Liste os sinais de golpe e o que eu devo confirmar por outro canal antes de fazer qualquer coisa. Não me diga que é seguro.
-44. **Checklist de rotina.** Transforme este passo a passo em um checklist de abertura ou fechamento, com responsável e horário: [passos].
-45. **Resumo de contrato.** Resuma este contrato em tópicos: minhas obrigações, as da outra parte, multas, prazos e renovação, e liste as cláusulas que merecem atenção de um advogado: [contrato sem dados pessoais].
-46. **★ Melhore meu prompt.** Este é um pedido que eu fiz à IA e a resposta não ficou boa: [cole o pedido]. Reescreva respondendo às quatro perguntas do capítulo 2 (quem você deve ser, o contexto, a tarefa e o formato) e me pergunte o que faltar.
-47. **★ Tire a "cara de IA".** Estes são textos que eu escrevi e que soam como eu: [cole 2 ou 3]. Reescreva este texto gerado por IA no mesmo estilo, com as minhas expressões e o mesmo tamanho de frase: [texto].
-48. **★ Checagem de fatos.** Liste todas as afirmações deste texto que precisam ser conferidas antes de publicar (números, preços, prazos, leis, nomes), marcando as que parecem inventadas: [texto].
-49. **★ Mascarar dados antes de usar a IA.** Tenho uma planilha de clientes com as colunas [nome, telefone, data, valor]. Me dê fórmulas do Planilhas Google em português para criar, em outra aba, uma cópia com o nome trocado por um código (CLIENTE 1, CLIENTE 2…) e sem telefone, para eu copiar só essa aba quando for analisar dados com IA.
-50. **★ Conselheiro crítico.** Este é meu plano para o próximo trimestre: [plano]. Aja como um conselheiro crítico: aponte os 3 maiores riscos, o que eu estou assumindo sem prova e como testar a ideia pequeno antes de investir.
+::: {.box .prompt}
+Monte uma planilha de caixa mensal para um [tipo de negócio]: entradas por forma de pagamento (dinheiro, Pix, débito, crédito) e saídas por categoria (fornecedores, aluguel, salários, impostos, retirada do dono, outros), com saldo do dia e saldo acumulado. Escreva as fórmulas do Planilhas Google em português e explique cada coluna em uma linha.
+:::
+
+### 24. ★ O preço real
+
+*Quando usar:* para os 3 produtos ou serviços que mais vende.
+
+::: {.box .prompt}
+Me explique, como para quem nunca estudou finanças, como calcular o preço de [produto ou serviço] considerando custo direto, meu tempo, despesas fixas do mês, taxas de cartão e de aplicativos, impostos e margem. Depois monte um modelo de planilha com fórmulas do Planilhas Google em português, em que eu só preencha os valores, e diga o que olhar no resultado.
+:::
+
+### 25. ★ Preço por canal
+
+*Quando usar:* se você vende no balcão e também por aplicativo.
+
+::: {.box .prompt}
+Vendo [produto] no balcão, pelo WhatsApp e no [aplicativo de entrega]. As taxas de cada canal são: [taxas]. Monte uma planilha com fórmulas que mostre quanto sobra em cada canal e o preço mínimo em cada um para manter a margem de [porcentagem]. Diga o que observar no resultado, sem decidir por mim.
+:::
+
+### 26. Cobrança educada
+
+*Quando usar:* para pagamento atrasado.
+
+::: {.box .prompt}
+Escreva uma mensagem de cobrança para um cliente com pagamento de R$ [valor] atrasado há [dias]. Tom firme e respeitoso, sem ameaça, até 4 linhas, com uma opção de acordo ([parcelar, nova data]) e uma pergunta final para a pessoa confirmar.
+:::
+
+## Cuidado e qualidade
+
+### 27. ★ Isso é golpe?
+
+*Quando usar:* sempre que um pedido de dinheiro ou de dados parecer estranho.
+
+::: {.box .prompt}
+Recebi esta mensagem (tirei os dados pessoais): [cole]. Liste os sinais de golpe que aparecem nela e o que eu devo confirmar por outro canal antes de fazer qualquer coisa. Não me diga que é seguro: diga só o que conferir.
+:::
+
+### 28. ★ Checagem antes de publicar
+
+*Quando usar:* em todo texto feito com IA que vai para cliente ou para as redes.
+
+::: {.box .prompt}
+Liste todas as afirmações deste texto que precisam ser conferidas antes de publicar: números, preços, prazos, leis, nomes e promessas. Marque as que parecem inventadas ou exageradas e sugira uma versão mais segura para cada uma.
+
+[cole o texto]
+:::
+
+### 29. ★ Tire a "cara de IA"
+
+*Quando usar:* quando o texto ficar bonito demais para ser seu.
+
+::: {.box .prompt}
+Estes são 2 ou 3 textos que eu escrevi e que soam como eu: [cole]. Reescreva o texto abaixo no mesmo estilo, com as minhas expressões e o mesmo tamanho de frase. Corte exageros e palavras que eu não usaria.
+
+[cole o texto feito com IA]
+:::
+
+### 30. ★ Esconder os dados antes de analisar
+
+*Quando usar:* antes de colar qualquer lista de clientes numa ferramenta de IA.
+
+::: {.box .prompt}
+Tenho uma planilha de clientes com as colunas [nome, telefone, data, valor]. Me dê as fórmulas do Planilhas Google em português para criar, em outra aba, uma cópia com o nome trocado por um código (CLIENTE 1, CLIENTE 2...) e sem o telefone. Vou copiar só essa aba quando for analisar dados com a IA.
+:::

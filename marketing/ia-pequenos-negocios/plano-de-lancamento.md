@@ -36,7 +36,7 @@ Taxa usada: **8,99% + R$ 2,49 por venda aprovada**, confirmada na central de aju
 
 ### Na Kiwify
 - [ ] Criar a conta. (Já conferido na central de ajuda: taxa 8,99% + R$ 2,49; cupons de 1% a 95% com validade; order bump com comissão de afiliado; inclusão manual de alunos gratuita. Ainda conferir no painel: pixel e regras do marketplace de afiliados.)
-- [ ] Cadastrar o produto: PDF de 43 páginas, capa (`pagina-de-vendas/assets/capa.png`), descrições (`descricao-kiwify.md`), R$ 37, garantia de 7 dias.
+- [ ] Cadastrar o produto: PDF de 45 páginas, capa (`pagina-de-vendas/assets/capa.png`), descrições (`descricao-kiwify.md`), R$ 37, garantia de 7 dias.
 - [ ] Criar o **cupom de lançamento** `LANCAMENTO27` com **27% de desconto** (R$ 37 → R$ 27,01), válido de D0 a D+6, no painel do produto (Configurações → cupons). Na abertura, o botão da página usa o link com o cupom já aplicado: `https://pay.kiwify.com.br/SEU-LINK?coupon=LANCAMENTO27`. Em D+7, voltar o link sem cupom.
 - [ ] Configurar o e-mail de entrega e o e-mail de suporte (davinevesoliveirapassos5@gmail.com).
 - [ ] **Fazer uma compra de teste** com seu próprio cartão ou Pix, receber o PDF, pedir o reembolso e confirmar que tudo funciona.
@@ -138,7 +138,7 @@ Próximas oportunidades, depois da validação: versão curta do livro na Amazon
 ## Textos prontos
 
 **Abertura (WhatsApp, D0):**
-> Oi, [nome]! Saiu o meu ebook *IA para Pequenos Negócios*. É um guia prático para usar IA gratuita no atendimento, no marketing e nas vendas, e medir o que realmente melhorou. Tem 50 prompts essenciais e um plano de 30 dias. Até [dia D+6] está por R$ 27: [link com UTM]. Se tiver qualquer dúvida, me chama aqui.
+> Oi, [nome]! Saiu o meu ebook *IA para Pequenos Negócios*. É um guia prático para usar IA gratuita no atendimento, no marketing e nas vendas, e medir o que realmente melhorou. Tem 30 prompts essenciais e um plano de 30 dias. Até [dia D+6] está por R$ 27: [link com UTM]. Se tiver qualquer dúvida, me chama aqui.
 
 **Lembrete do último dia (WhatsApp, D+6):**
 > Passando só para avisar: hoje é o último dia do preço de lançamento do *IA para Pequenos Negócios* (R$ 27). Amanhã volta para R$ 37. [link]
@@ -147,7 +147,7 @@ Próximas oportunidades, depois da validação: versão curta do livro na Amazon
 > Oi, [nome]! Lancei um ebook prático de IA para pequenos negócios, sem promessas milagrosas: é um método para medir resultados com ferramentas gratuitas. Como você conversa com muitos donos de negócio, queria te convidar para indicar com link de afiliado, com 40% de comissão. Posso te mandar o livro para você avaliar antes?
 
 **Legenda de abertura (Instagram):**
-> Mais da metade dos pequenos negócios já usou IA (Sebrae, 2026). Mas usar não é o mesmo que ter resultado. Escrevi um guia para mudar isso: 5 números para acompanhar, 50 prompts essenciais e um plano de 30 dias, só com ferramentas gratuitas. Link na bio.
+> Mais da metade dos pequenos negócios já usou IA (Sebrae, 2026). Mas usar não é o mesmo que ter resultado. Escrevi um guia para mudar isso: 5 números para acompanhar, 30 prompts essenciais e um plano de 30 dias, só com ferramentas gratuitas. Link na bio.
 
 ## Riscos
 

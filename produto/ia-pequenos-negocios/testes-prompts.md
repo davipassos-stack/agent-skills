@@ -82,3 +82,13 @@ Para cada ferramenta (ChatGPT e Gemini, versões gratuitas):
 
 - 44 prompts vêm do kit testado acima, sem mudança de conteúdo (só renumerados). O antigo nº 95 trocou a menção à fórmula "P.C.T.F." pelas quatro perguntas do capítulo 2.
 - 6 prompts são novos e **ainda não passaram pela rubrica de teste**: Primeira conversa, Ficha por áudio, Caderno para planilha, Passo a passo no celular, Perguntas que a busca com IA faz e Isso é golpe?. Testar antes do lançamento nas ferramentas gratuitas (Meta AI, ChatGPT e Gemini), em especial o de foto, que depende de a ferramenta aceitar imagem.
+
+## Versão 2.1 do kit (dezembro de 2026): 30 prompts essenciais
+
+O kit foi reduzido de 50 para os 30 prompts mais úteis para quem está começando. Critérios de escolha: ligação com o painel de 5 números, uso toda semana e risco de erro caro (dinheiro, golpe, dados de clientes).
+
+Todos os 30 foram **reescritos** com o mesmo padrão: campos entre colchetes para o contexto, pedido de formato fixo, "não invente" e "[CONFERIR]" para o que faltar, e fórmulas do Planilhas Google em português sempre que há dinheiro. Cada um ganhou uma linha "Quando usar".
+
+- 25 vêm de prompts do kit testado (mesma tarefa, texto novo).
+- 5 vieram dos prompts novos da versão 2.0, que nunca tinham sido testados: Primeira conversa, Ficha por áudio, Do caderno para a planilha, O que a busca com IA pergunta e Isso é golpe?. O "Passo a passo no celular" saiu do kit.
+- **Nenhum dos 30 textos novos passou ainda pela rubrica nas ferramentas gratuitas.** Antes do lançamento, rodar os 30 no Meta AI, no ChatGPT e no Gemini com a ficha de teste, anotar nota de 0 a 10 e ajustar o que recusar, inventar dado ou ignorar o formato. Atenção especial ao nº 3 (precisa de ferramenta que aceite foto) e aos nº 5, 23, 24 e 25 (fórmulas: conferir se funcionam colando no Planilhas Google).

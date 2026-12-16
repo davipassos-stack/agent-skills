@@ -94,3 +94,9 @@ ol { padding-left: 1.9em; }
 
 body.only-cover > *:not(.cover) { display: none !important; }
 body.no-cover .cover { display: none; }
+
+/* Kit: título do prompt, "quando usar" e o quadro */
+h3 { font-size: 11pt; margin: 1.35em 0 .2em; }
+h3 + p { font-family: var(--sans); font-size: 7.9pt; color: var(--muted); margin: 0 0 .45em; break-after: avoid; }
+h3 + p em { font-style: normal; font-weight: 600; color: var(--ink); }
+h3 + p + .prompt { margin-top: 0; }
