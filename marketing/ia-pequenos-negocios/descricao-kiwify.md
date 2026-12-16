@@ -7,7 +7,7 @@
 **Garantia:** 7 dias
 **Imagem do produto:** `pagina-de-vendas/assets/capa.png`
 **Página de vendas:** URL onde `pagina-de-vendas/` for publicada
-**Página de obrigado / suporte:** e-mail de contato
+**Página de obrigado / suporte:** davinevesoliveirapassos5@gmail.com
 
 ## Descrição curta (até ~300 caracteres)
 Guia prático para donos de pequenos negócios usarem IA gratuita no atendimento, no marketing, nas vendas e nas finanças, com um método simples para medir resultados. PDF com 62 páginas, 100 prompts prontos e plano de 30 dias.

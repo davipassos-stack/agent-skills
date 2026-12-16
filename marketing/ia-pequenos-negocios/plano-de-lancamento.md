@@ -38,7 +38,7 @@ Taxa usada: **8,99% + R$ 2,49 por venda aprovada**, confirmada na central de aju
 - [ ] Criar a conta. (Já conferido na central de ajuda: taxa 8,99% + R$ 2,49; cupons de 1% a 95% com validade; order bump com comissão de afiliado; inclusão manual de alunos gratuita. Ainda conferir no painel: pixel e regras do marketplace de afiliados.)
 - [ ] Cadastrar o produto: PDF de 62 páginas, capa (`pagina-de-vendas/assets/capa.png`), descrições (`descricao-kiwify.md`), R$ 37, garantia de 7 dias.
 - [ ] Criar o **cupom de lançamento** `LANCAMENTO27` com **27% de desconto** (R$ 37 → R$ 27,01), válido de D0 a D+6, no painel do produto (Configurações → cupons). Na abertura, o botão da página usa o link com o cupom já aplicado: `https://pay.kiwify.com.br/SEU-LINK?coupon=LANCAMENTO27`. Em D+7, voltar o link sem cupom.
-- [ ] Configurar o e-mail de entrega e o e-mail de suporte.
+- [ ] Configurar o e-mail de entrega e o e-mail de suporte (davinevesoliveirapassos5@gmail.com).
 - [ ] **Fazer uma compra de teste** com seu próprio cartão ou Pix, receber o PDF, pedir o reembolso e confirmar que tudo funciona.
 
 ### Página de vendas
