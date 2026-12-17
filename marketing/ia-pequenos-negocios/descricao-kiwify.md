@@ -7,7 +7,7 @@
 **Garantia:** 7 dias
 **Imagem do produto:** `pagina-de-vendas/assets/capa.png`
 **Página de vendas:** URL onde `pagina-de-vendas/` for publicada
-**Página de obrigado / suporte:** davinevesoliveirapassos5@gmail.com
+**Página de obrigado / suporte:** nevesdavi707@gmail.com
 
 ## Descrição curta (até ~300 caracteres)
 Guia prático para donos de pequenos negócios que ainda não usam IA: da primeira conversa no celular ao atendimento, às vendas e às contas, com um método simples para medir resultados. PDF com 45 páginas, 30 prompts essenciais e plano de 30 dias.
