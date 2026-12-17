@@ -21,14 +21,16 @@ Baseado na Central de Ajuda oficial da Kiwify (consultada em 16/12/2026). Se alg
 - [ ] Nome: `30 Dias de Posts Prontos`. Preço: **R$ 17,00**.
 - [ ] Site (obrigatório): por enquanto o link do seu Instagram; troque pelo da página de vendas quando ela estiver no ar.
 - [ ] Descrição: copiar de `produto/ia-pequenos-negocios/order-bump/descricao-kiwify.md`.
+- [ ] Imagem do produto: `capa-posts.png`. E-mail de suporte: `nevesdavi707@gmail.com`.
 - [ ] Salvar.
 - [ ] Menu **Área de membros** → abrir a área deste produto → **Adicionar** um módulo "Material" → adicionar conteúdo e anexar `30-Dias-de-Posts-Prontos.pdf` (até 10 arquivos por conteúdo, 100 MB cada).
 
-## 3. Produto "IA para Pequenos Negócios — Nível 2"
+## 3. Produto "IA para Pequenos Negócios: Nível 2"
 
 - [ ] Produtos → Criar produto → pagamento **único** → entrega **Área de Membros da Kiwify**.
-- [ ] Nome: `IA para Pequenos Negócios — Nível 2`. Preço: **R$ 67,00**.
+- [ ] Nome: `IA para Pequenos Negócios: Nível 2`. Preço: **R$ 67,00**.
 - [ ] Site: Instagram por enquanto. Descrição: `produto/ia-pequenos-negocios/nivel-2/descricao-kiwify.md`.
+- [ ] Imagem do produto: `capa-nivel-2.png`. E-mail de suporte: `nevesdavi707@gmail.com`.
 - [ ] Área de membros → módulo "Nível 2" → conteúdo com os anexos: `IA-para-Pequenos-Negocios-Nivel-2.pdf` e as 4 planilhas + `Instrucoes-do-Assistente.txt` (ou o ZIP inteiro).
 - [ ] Desconto para quem comprou o ebook: nas configurações do Nível 2, ativar o **desconto automático para compradores de outro produto**, escolhendo o ebook e **30%** (R$ 67 → R$ 46,90).
 - [ ] Concluintes do Desafio: aba **Alunos** → **Adicionar aluno** → nome, e-mail e grupo de acesso → Adicionar. É grátis e é assim que o prêmio é entregue.
@@ -38,6 +40,7 @@ Baseado na Central de Ajuda oficial da Kiwify (consultada em 16/12/2026). Se alg
 - [ ] Produtos → Criar produto → pagamento **único** → entrega **Área de Membros da Kiwify**.
 - [ ] Nome: `IA para Pequenos Negócios em 10 Passos`. Preço: **R$ 37,00**.
 - [ ] Site: Instagram por enquanto. Descrição: `marketing/ia-pequenos-negocios/descricao-kiwify.md`.
+- [ ] Imagem do produto: `capa-ebook.png`. E-mail de suporte: `nevesdavi707@gmail.com`.
 - [ ] Área de membros → módulo "Ebook" com `IA-para-Pequenos-Negocios.pdf`; módulo "Desafio 30 Dias" com `Planilha-Desafio-30-Dias.xlsx` e o link do formulário do desafio.
 - [ ] **Order bump:** nas configurações do produto, seção de order bump → adicionar o produto "30 Dias de Posts Prontos". Coloque o preço (R$ 17) no texto do bump, porque o checkout só mostra o total na hora de pagar.
 - [ ] **Cupom de lançamento:** configurações → ativar cupons de desconto → adicionar `LANCAMENTO27`, **27%**, início no dia do lançamento e fim 7 dias depois, aplicado à oferta principal.
