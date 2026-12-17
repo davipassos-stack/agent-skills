@@ -1,26 +1,32 @@
 ::: {.cover}
-::: {.cover-tag}
-NÍVEL 2 · EXTENSÃO EXCLUSIVA
+::: {.cover-top}
+<span>Nível 2</span><span>Extensão exclusiva</span>
 :::
 
-# IA para Pequenos Negócios {.cover-title .unnumbered .unlisted}
-
-::: {.cover-level}
-Nível 2
-:::
+# <span class="cv-ia">IA</span> para Pequenos Negócios <span class="cv-passos">Nível 2</span> {.cover-title .unnumbered .unlisted}
 
 ::: {.cover-sub}
-Assistente do seu negócio, automações gratuitas, decisões com os seus dados, playbooks por segmento e um plano de 90 dias
+Um assistente que conhece o seu negócio, automações gratuitas, decisões com os seus dados e um plano de 90 dias.
 :::
 
-::: {.cover-author}
-AUTOR_PLACEHOLDER
+```{=html}
+<div class="cover-card">
+  <div class="cc-head"><span>Painel ampliado: 8 números</span><span>Ciclo 1</span><span>Ciclo 6</span></div>
+  <div class="cc-row"><span>Os 5 números do primeiro livro</span><i></i><i></i></div>
+  <div class="cc-row"><span>Margem bruta</span><i></i><i></i></div>
+  <div class="cc-row"><span>Saldo de caixa projetado</span><i></i><i></i></div>
+  <div class="cc-row"><span>Nota de satisfação</span><i></i><i></i></div>
+</div>
+```
+
+::: {.cover-foot}
+<span class="cv-author">AUTOR_PLACEHOLDER</span><span class="cv-perks">5 arquivos prontos · 50 prompts avançados · Plano de 90 dias</span>
 :::
 :::
 
 ::: {.page .credits}
 **IA para Pequenos Negócios: Nível 2**
-Extensão do livro *IA para Pequenos Negócios*
+Extensão do livro *IA para Pequenos Negócios em 10 Passos*
 
 © 2026 AUTOR_PLACEHOLDER. Todos os direitos reservados. Nenhuma parte deste material pode ser reproduzida ou distribuída sem autorização por escrito, exceto trechos curtos em resenhas, com citação da fonte.
 
@@ -32,7 +38,7 @@ Material educativo. Os exemplos são fictícios. Nenhum método aqui garante aum
 
 Texto e autoria: AUTOR_PLACEHOLDER. Pesquisa feita com apoio de ferramentas de IA e conferida nas fontes oficiais.
 
-Tipografia: Inter e Sora, sob SIL Open Font License.
+Tipografia: Source Serif 4 e Inter, sob SIL Open Font License.
 :::
 
 ::: {.page .toc-page}

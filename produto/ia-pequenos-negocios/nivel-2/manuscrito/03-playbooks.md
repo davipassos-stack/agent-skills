@@ -214,7 +214,7 @@ No Desafio 30 Dias você fez um ciclo completo. Agora são **seis ciclos de duas
 
 ## O painel ampliado: 8 números
 
-Mantenha os 5 do primeiro livro e acrescente 3:
+Mantenha os 5 do passo 3 do primeiro livro e acrescente 3:
 
 | # | Número | Como medir |
 |---|---|---|
@@ -268,7 +268,7 @@ Estas são as fichas dos meus 6 ciclos e o painel de 8 números das últimas 12 
 - Lei Geral de Proteção de Dados (Lei 13.709/2018): <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>
 - Código de Defesa do Consumidor (Lei 8.078/1990): <https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm>
 - Datas móveis de 2027 (Carnaval, Páscoa, Dia das Mães, Dia dos Pais, Black Friday) calculadas pelo calendário.
-- Tipografia: Inter e Sora (SIL Open Font License 1.1), <https://openfontlicense.org>
+- Tipografia: Source Serif 4 e Inter (SIL Open Font License 1.1), <https://openfontlicense.org>
 
 ::: {.closing}
 **Obrigado por chegar até aqui.**

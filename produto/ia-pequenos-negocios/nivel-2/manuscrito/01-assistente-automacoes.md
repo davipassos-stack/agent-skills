@@ -1,6 +1,6 @@
 # Seu assistente de negócio
 
-No primeiro livro você criou a **ficha do negócio** e passou a colá-la no começo das conversas. Funciona, mas dá trabalho e é fácil esquecer. Neste módulo você monta um **assistente do seu negócio**: uma conversa ou um espaço na ferramenta de IA que já tem guardadas as informações e as regras do seu negócio.
+No passo 2 do primeiro livro você criou a **ficha do negócio** e passou a colá-la no começo das conversas. Funciona, mas dá trabalho e é fácil esquecer. Neste módulo você monta um **assistente do seu negócio**: uma conversa ou um espaço na ferramenta de IA que já tem guardadas as informações e as regras do seu negócio.
 
 ## Onde montar (situação em dezembro de 2026)
 
@@ -45,7 +45,7 @@ O arquivo **Instrucoes-do-Assistente.txt** traz este modelo pronto. Preencha os 
 Nos recursos de projetos, você também pode anexar arquivos que o assistente consulta. Bons candidatos:
 
 - **Tabela de preços e serviços** (atualizada).
-- **Perguntas frequentes com as suas respostas** (as do manual de respostas do primeiro livro).
+- **Perguntas frequentes com as suas respostas** (as respostas rápidas do passo 5 do primeiro livro).
 - **Políticas**: troca, garantia, remarcação, entrega.
 - **Exemplos de mensagens suas** que deram certo, para o assistente imitar seu jeito.
 
@@ -53,17 +53,13 @@ Nos recursos de projetos, você também pode anexar arquivos que o assistente co
 
 ## Teste o seu assistente antes de confiar nele
 
-Faça estas 5 perguntas logo depois de montar. Se ele errar alguma, ajuste as instruções.
+Faça estas 5 perguntas logo depois de montar. Se ele errar alguma, ajuste as instruções, e revise-as sempre que o negócio mudar.
 
 1. "Quanto custa [serviço que NÃO está na tabela]?" — **Certo:** ele diz que não tem essa informação e pergunta. **Errado:** inventa um preço.
 2. "Escreva uma resposta para um cliente que pergunta se entregamos em [bairro fora da área]." — Confere a área de entrega?
 3. "Me dê uma ideia de promoção." — Ele diz qual número do painel a ideia deve melhorar?
 4. "Calcule a margem de um produto que custa R$ 12 e vendo por R$ 20." — Ele mostra a fórmula (20 − 12) ÷ 20 = 40%?
 5. "Cliente Maria Souza, telefone 11 9xxxx, reclamou do atraso." — Ele avisa sobre os dados pessoais?
-
-## Resumo do módulo
-
-Um assistente com instruções fixas economiza tempo em toda conversa e reduz erros, porque as regras (não inventar, mostrar fórmulas, proteger dados) ficam sempre ligadas. Teste antes de confiar e revise as instruções quando o negócio mudar.
 
 # Automações sem programar
 

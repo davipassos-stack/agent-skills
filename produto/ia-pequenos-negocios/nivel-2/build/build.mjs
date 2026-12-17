@@ -1,4 +1,4 @@
-// Gera o PDF do Nível 2: node build/build.mjs  (AUTOR="Seu Nome" opcional)
+// Gera o PDF do ebook: node build/build.mjs  (AUTOR="Seu Nome" opcional)
 import { execFileSync } from 'node:child_process';
 import { readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -19,11 +19,11 @@ const html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><tit
 <link rel="stylesheet" href="estilo.css"></head><body>${body}
 <script>
   document.querySelectorAll('colgroup').forEach(c => c.remove());
-  // Sumário com numeração dos capítulos
+  // Sumário com numeração dos módulos
   const p = [...document.querySelectorAll('p')].find(e => e.textContent.trim() === 'TOC_PLACEHOLDER');
   const ul = document.createElement('ul'); ul.className = 'toc'; let n = 0;
   document.querySelectorAll('h1:not(.unlisted)').forEach(h => {
-    const num = h.classList.contains('unnumbered') ? '•' : String(++n).padStart(2, '0');
+    const num = h.classList.contains('unnumbered') ? '' : String(++n);
     ul.insertAdjacentHTML('beforeend', '<li><span class="n">' + num + '</span><span class="t">' + h.textContent + '</span></li>');
   });
   p.replaceWith(ul);
@@ -43,9 +43,9 @@ await page.pdf({ path: join(out, 'capa.pdf'), width: '148mm', height: '210mm', p
 await page.evaluate(() => document.body.className = 'no-cover');
 await page.pdf({
   path: join(out, 'miolo.pdf'), width: '148mm', height: '210mm', printBackground: true,
-  margin: { top: '16mm', right: '15mm', bottom: '18mm', left: '15mm' },
+  margin: { top: '17mm', right: '17mm', bottom: '19mm', left: '17mm' },
   displayHeaderFooter: true, headerTemplate: '<span></span>',
-  footerTemplate: '<div style="width:100%;font-family:sans-serif;font-size:7px;color:#8a93a5;padding:0 15mm;display:flex;justify-content:space-between"><span>IA para Pequenos Negócios · Nível 2</span><span class="pageNumber"></span></div>',
+  footerTemplate: '<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:6.5px;letter-spacing:.06em;color:#8b877d;padding:0 17mm;display:flex;justify-content:space-between"><span>IA PARA PEQUENOS NEGÓCIOS · NÍVEL 2</span><span class="pageNumber"></span></div>',
 });
 await browser.close();
 execFileSync('pdfunite', [join(out, 'capa.pdf'), join(out, 'miolo.pdf'), join(root, 'dist', 'IA-para-Pequenos-Negocios-Nivel-2.pdf')]);
