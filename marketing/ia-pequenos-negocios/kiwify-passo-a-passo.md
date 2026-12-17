@@ -62,3 +62,12 @@ Baseado na Central de Ajuda oficial da Kiwify (consultada em 16/12/2026). Se alg
 - Cupons de desconto: https://ajuda.kiwify.com.br/pt-br/article/cupons-de-desconto-l808xv/
 - Verificação de identidade: https://ajuda.kiwify.com.br/pt-br/article/verificacao-de-identidade-1xd4l9m/
 - Como alterar a minha conta bancária: https://ajuda.kiwify.com.br/pt-br/article/como-alterar-a-minha-conta-bancaria-fophzq/
+
+## Situação em 17/12/2026
+
+- Produtos criados: 30 Dias de Posts Prontos (R$ 17), Nível 2 (R$ 67) e IA para Pequenos Negócios em 10 Passos (R$ 37).
+- Checkout do ebook: https://pay.kiwify.com.br/UasO1Y3 (já no botão da página de vendas, com `?coupon=LANCAMENTO27` até 23/12 23:59).
+- Cupom LANCAMENTO27: 27%, de 16/12/2026 00:00 a 23/12/2026 23:59.
+- Desconto automático do Nível 2 para quem comprou o ebook: 30%, código CLIENTE10PASSOS30.
+- Página de vendas: https://project-deployment-ceb161.netlify.app
+- Pendente (feito à mão): anexar as 3 capas e os 5 materiais, apagar os módulos de exemplo da Kiwify ("Configurando as Aulas" e "Organizando o Conteúdo") nas 3 áreas de membros, conferir onde fica o e-mail de suporte, compra de teste.

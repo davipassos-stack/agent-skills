@@ -18,7 +18,7 @@
       <ul class="chips">
         <li>Sem saber programar</li><li>Só ferramentas gratuitas</li><li>30 prompts essenciais</li><li>Plano de 30 dias</li>
       </ul>
-      <a class="btn cta" href="#oferta">Quero o ebook por R$ 37</a>
+      <a class="btn cta" href="#oferta" data-cta-preco>Quero o ebook por R$ 37</a>
       <p class="micro">PDF de 45 páginas · acesso imediato após a confirmação do pagamento · garantia de 7 dias</p>
     </div>
     <img class="cover" src="assets/capa.png" alt="Capa do ebook IA para Pequenos Negócios em 10 Passos, de Davi Passos" width="340" height="482">
@@ -146,7 +146,8 @@
         <li>Modelos de painel e ficha do negócio</li>
         <li>Planilha do Desafio 30 Dias e acesso ao desafio</li>
       </ul>
-      <p class="price">R$ 37<small>,00</small></p>
+      <p class="price" data-preco>R$ 37<small>,00</small></p>
+      <p class="center micro launch" data-lancamento hidden>Preço de lançamento com o cupom LANCAMENTO27, já aplicado no checkout, até 23/12 às 23h59 (horário de Brasília). Depois volta para R$ 37.</p>
       <p class="center micro">pagamento único · formas de pagamento disponíveis no checkout</p>
       <p class="center" style="margin-top:18px"><a class="btn cta" href="#" data-checkout>Comprar agora</a></p>
       <p class="center micro">Pagamento processado com segurança pela Kiwify. Você recebe o acesso no e-mail informado na compra.</p>
@@ -192,11 +193,18 @@
 
 <script>
   // Cole aqui o link de checkout do produto na Kiwify (Produtos → seu produto → Links)
-  const CHECKOUT_URL = 'https://pay.kiwify.com.br/COLE-SEU-LINK-AQUI';
-  // Semana de lançamento: CUPOM = 'LANCAMENTO27'. A partir de D+7: CUPOM = ''.
-  const CUPOM = '';
-  const link = CUPOM ? CHECKOUT_URL + '?coupon=' + encodeURIComponent(CUPOM) : CHECKOUT_URL;
+  const CHECKOUT_URL = 'https://pay.kiwify.com.br/UasO1Y3';
+  // Lançamento: o cupom vale na Kiwify até 23/12/2026 23:59 (Brasília). Depois disso a página volta sozinha ao preço cheio.
+  const CUPOM = 'LANCAMENTO27';
+  const FIM_LANCAMENTO = new Date('2026-12-23T23:59:59-03:00');
+  const lancamento = CUPOM && new Date() <= FIM_LANCAMENTO;
+  const link = lancamento ? CHECKOUT_URL + '?coupon=' + encodeURIComponent(CUPOM) : CHECKOUT_URL;
   document.querySelectorAll('[data-checkout]').forEach(a => a.href = link);
+  if (lancamento) {
+    document.querySelectorAll('[data-cta-preco]').forEach(a => a.textContent = 'Quero o ebook por R$ 27,01');
+    document.querySelectorAll('[data-preco]').forEach(p => p.innerHTML = '<s>R$ 37</s> R$ 27<small>,01</small>');
+    document.querySelectorAll('[data-lancamento]').forEach(p => p.hidden = false);
+  }
 </script>
 </body>
 </html>
