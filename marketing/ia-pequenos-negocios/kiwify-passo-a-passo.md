@@ -12,7 +12,7 @@ Baseado na Central de Ajuda oficial da Kiwify (consultada em 16/12/2026). Se alg
 
 - [ ] Criar a conta em kiwify.com.br com seu CPF (sem CNPJ, como combinado).
 - [ ] Financeiro → Dados bancários: cadastrar uma conta **no seu próprio CPF** (conta em outro nome faz o saque falhar).
-- [ ] Verificação de identidade: a Kiwify pode pedir documento (RG ou CNH) e selfie já no cadastro inicial (foi o que aconteceu em 17/12/2026) ou depois da primeira venda. A análise costuma levar minutos, mas pode demorar até 24 horas. O saque só libera depois da verificação.
+- [ ] Verificação de identidade: fica disponível depois da primeira venda, em Financeiro → Identidade, com documento (RG ou CNH) e selfie. Dá para cadastrar e vender antes; só o saque espera a verificação (conferido no painel em 17/12/2026).
 
 ## 2. Produto "30 Dias de Posts Prontos" (order bump)
 
