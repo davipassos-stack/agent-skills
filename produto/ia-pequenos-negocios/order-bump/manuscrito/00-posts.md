@@ -1,28 +1,38 @@
 ::: {.cover}
-::: {.cover-tag}
-COMPLEMENTO · IA PARA PEQUENOS NEGÓCIOS
+::: {.cover-top}
+<span>Complemento</span><span>IA para Pequenos Negócios</span>
 :::
 
-# 30 Dias de Posts Prontos {.cover-title .unnumbered .unlisted}
+# <span class="cv-ia">30 Dias</span> de Posts Prontos <span class="cv-passos">para pequenos negócios</span> {.cover-title .unnumbered .unlisted}
 
 ::: {.cover-sub}
-Calendários completos para alimentação, beleza e serviços, com ideia, formato e legenda de cada dia, e um jeito simples de medir o que funciona
+Calendários completos para alimentação, beleza e serviços, com ideia, formato e legenda de cada dia.
 :::
 
-::: {.cover-author}
-AUTOR_PLACEHOLDER
+```{=html}
+<div class="cover-card two">
+  <div class="cc-head"><span>O mês em 4 semanas</span><span>Número que melhora</span></div>
+  <div class="cc-row"><span>1 · Quem você é</span><b>Contatos novos</b></div>
+  <div class="cc-row"><span>2 · Produto com preço</span><b>Conversão</b></div>
+  <div class="cc-row"><span>3 · Ensinar e tirar dúvidas</span><b>Contatos novos</b></div>
+  <div class="cc-row"><span>4 · Prova social e oferta</span><b>Clientes que voltam</b></div>
+</div>
+```
+
+::: {.cover-foot}
+<span class="cv-author">AUTOR_PLACEHOLDER</span><span class="cv-perks">90 legendas · 3 segmentos · Medição simples</span>
 :::
 :::
 
 ::: {.page .credits}
 **30 Dias de Posts Prontos**
-Complemento do livro *IA para Pequenos Negócios*
+Complemento do livro *IA para Pequenos Negócios em 10 Passos*
 
 © 2026 AUTOR_PLACEHOLDER. Todos os direitos reservados.
 
 Conteúdo atualizado em dezembro de 2026. Os exemplos são fictícios. Instagram, WhatsApp e Google são marcas de seus respectivos donos, citadas apenas para identificar as ferramentas.
 
-Texto e autoria: AUTOR_PLACEHOLDER. Pesquisa feita com apoio de ferramentas de IA. Tipografia: Inter e Sora, sob SIL Open Font License.
+Texto e autoria: AUTOR_PLACEHOLDER. Pesquisa feita com apoio de ferramentas de IA. Tipografia: Source Serif 4 e Inter, sob SIL Open Font License.
 :::
 
 ::: {.page .toc-page}
@@ -41,7 +51,7 @@ Cada post tem:
 - **Ideia:** o que mostrar.
 - **Legenda:** pronta para adaptar. Troque o que está entre colchetes e ajuste ao seu jeito de falar.
 
-As semanas seguem a mesma lógica do livro:
+As semanas seguem a mesma lógica do livro, ligadas ao painel de 5 números do passo 3:
 
 | Semana | Objetivo | Número do painel |
 |---|---|---|

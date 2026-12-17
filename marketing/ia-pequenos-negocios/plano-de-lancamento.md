@@ -49,7 +49,7 @@ Taxa usada: **8,99% + R$ 2,49 por venda aprovada**, confirmada na central de aju
 - [ ] Criar links com UTM para cada canal (ex.: `?utm_source=whatsapp`, `?utm_source=instagram`, `?utm_source=parceiro-nome`), para saber de onde veio cada venda.
 
 ### Produto do order bump: "30 dias de posts prontos" (R$ 17)
-- [x] Produzido: `produto/ia-pequenos-negocios/order-bump/dist/30-Dias-de-Posts-Prontos.pdf` (18 páginas, 90 posts para alimentação, beleza e serviços).
+- [x] Produzido: `produto/ia-pequenos-negocios/order-bump/dist/30-Dias-de-Posts-Prontos.pdf` (15 páginas, 90 posts para alimentação, beleza e serviços).
 - [ ] Cadastrar como order bump no checkout do ebook (texto em `produto/ia-pequenos-negocios/order-bump/descricao-kiwify.md`).
 
 ### Desafio 30 Dias (fidelização)
